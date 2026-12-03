@@ -288,13 +288,6 @@
   color: transparent;
 }
 
-@utility text-waitlist-count {
-  background: linear-gradient(180deg, #f0c4a0 0%, #d97745 48%, #b84a28 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
 @utility text-accent-gradient-dark {
   background: linear-gradient(110deg, var(--grad-a) 0%, var(--grad-b) 38%, var(--grad-c) 100%);
   -webkit-background-clip: text;

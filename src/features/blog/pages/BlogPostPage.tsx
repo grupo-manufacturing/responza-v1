@@ -89,7 +89,7 @@ function BlogPostContent({ post }: { readonly post: BlogPost }) {
           />
           <p className="relative text-2xl font-semibold tracking-tight text-on-dark">WhatsApp and Instagram, in one AI inbox</p>
           <p className="relative mx-auto mt-3 max-w-lg text-sm leading-relaxed text-on-dark-muted">
-            AI draft replies you approve and in-chat translation, all in one mobile app. Responza is in open testing on
+            AI draft replies you approve and in-chat translation, all in one mobile app. Responza is in Early Access on
             Google Play.
           </p>
           <div className="relative mt-6 flex justify-center">

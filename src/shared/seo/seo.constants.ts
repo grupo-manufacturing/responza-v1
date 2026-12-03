@@ -1,7 +1,7 @@
 export const SITE_URL = 'https://responza.in'
 
 const SITE_DESCRIPTION =
-  'Responza puts WhatsApp Business and Instagram DMs in one AI inbox. Draft replies, translate and summarise chats in seconds. Join the open test on Google Play.'
+  'Responza puts WhatsApp Business and Instagram DMs in one AI inbox. Draft replies, translate and summarise chats in seconds. Get Early Access on Google Play.'
 
 export type SeoPage = {
   readonly path: string
@@ -16,7 +16,7 @@ export type SeoPage = {
 export const SEO_PAGES = {
   home: {
     path: '/',
-    title: 'Responza AI: WhatsApp & Instagram Inbox | Open Testing',
+    title: 'Responza AI: WhatsApp & Instagram Inbox | Early Access',
     description: SITE_DESCRIPTION,
     lastModified: '2026-11-19',
   },
@@ -53,12 +53,6 @@ export const SEO_PAGES = {
     path: '/404',
     title: 'Page not found | Responza AI',
     description: 'The page you are looking for does not exist.',
-    noindex: true,
-  },
-  waitlistAdmin: {
-    path: '/admin/waitlist',
-    title: 'Waitlist Admin | Responza',
-    description: 'Private waitlist signup list for Responza operators.',
     noindex: true,
   },
 } as const satisfies Record<string, SeoPage>

@@ -1,14 +1,13 @@
-import { LIVE_CHANNELS, ROADMAP_CHANNELS } from '@/features/landing/constants'
+import { LIVE_CHANNELS, PLAY_STORE_URL, ROADMAP_CHANNELS } from '@/features/landing/constants'
 import {
   MetaTechProviderBadge,
   PhoneMockup,
   PhoneScreenImage,
+  PlayStoreButton,
   Reveal,
   SectionBadge,
   SparkleIcon,
 } from '@/shared/ui/brand-ui'
-
-import { WaitlistForm } from './WaitlistForm'
 
 function FloatingChip({
   className,
@@ -60,8 +59,8 @@ export function LandingHero() {
               and summarises chats, so you answer customers in seconds, not hours.
             </p>
 
-            <div id="waitlist" className="mt-8 w-full max-w-lg scroll-mt-28">
-              <WaitlistForm />
+            <div className="mt-8 flex w-full max-w-md flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
+              <PlayStoreButton href={PLAY_STORE_URL} />
             </div>
           </Reveal>
         </div>

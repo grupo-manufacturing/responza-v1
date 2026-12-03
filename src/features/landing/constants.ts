@@ -1,7 +1,5 @@
-/** Google Play open-testing listing. Swap for the production listing URL once the app is public. */
+/** Google Play Early Access listing. Swap for the production listing URL once the app is public. */
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=in.responza.app'
-
-export const WAITLIST_HREF = '/#waitlist'
 
 export const NAV_LINKS = [
   { href: '/#features', label: 'Features' },
@@ -97,7 +95,7 @@ export const HOW_IT_WORKS = [
   {
     step: '01',
     title: 'Install the app',
-    description: 'Join the open test on Google Play and create your account in a minute.',
+    description: 'Get Early Access on Google Play and create your account in a minute.',
   },
   {
     step: '02',
@@ -184,11 +182,11 @@ export const LANDING_FAQS = [
   },
   {
     q: 'Is the app available yet?',
-    a: 'Responza is in open testing on Google Play, so you can install and use it today. The public launch follows once testing wraps up.',
+    a: 'Responza is in Early Access on Google Play, so you can install and use it today. The public launch follows soon.',
   },
   {
     q: 'How do I get the app?',
-    a: 'Open the Google Play open-testing link on your Android phone and tap to join. If you are not on Android, join the waitlist and we will email you when more platforms are ready.',
+    a: 'Open the Google Play link on your Android phone and tap to install. If you are not on Android yet, email contact@responza.in and we will let you know when more platforms are ready.',
   },
   {
     q: 'How do AI draft replies work?',

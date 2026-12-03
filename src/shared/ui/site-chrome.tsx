@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 
-import { NAV_LINKS, PLAY_STORE_URL, WAITLIST_HREF } from '@/features/landing/constants'
+import { NAV_LINKS, PLAY_STORE_URL } from '@/features/landing/constants'
 import { LEGAL_FOOTER_LINKS } from '@/features/landing/legal.constants'
 import { LandingButton, LandingLogo, PlayIcon, ThemeToggle, Wordmark } from '@/shared/ui/brand-ui'
 
@@ -101,7 +101,7 @@ export function SiteHeader() {
             <div className="mt-3 flex flex-col gap-2 border-t border-border-dark pt-3">
               <LandingButton to={PLAY_STORE_URL} variant="primary" className="w-full" onClick={closeMenu}>
                 <PlayIcon className="h-4 w-4" />
-                Join open testing
+                Get Early Access
               </LandingButton>
             </div>
           </div>
@@ -132,7 +132,7 @@ export function SiteFooter() {
               className="mt-6 inline-flex items-center gap-2 rounded-[var(--radius-pill)] border border-border-dark bg-ink/[0.04] px-4 py-2 text-sm text-on-dark transition-colors hover:bg-ink/10"
             >
               <PlayIcon className="h-4 w-4" />
-              Open testing on Google Play
+              Early Access on Google Play
             </a>
           </div>
 
@@ -146,9 +146,8 @@ export function SiteFooter() {
 
           <FooterColumn title="Get started">
             <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
-              Google Play (open testing)
+              Google Play (Early Access)
             </a>
-            <a href={WAITLIST_HREF}>Join the waitlist</a>
             <a href="mailto:contact@responza.in">contact@responza.in</a>
           </FooterColumn>
 

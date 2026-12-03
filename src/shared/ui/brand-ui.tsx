@@ -182,7 +182,7 @@ export function PlayStoreButton({
   href,
   size = 'lg',
   className = '',
-  label = 'Join open testing on Google Play',
+  label = 'Get Early Access on Google Play',
 }: {
   readonly href: string
   readonly size?: 'md' | 'lg'

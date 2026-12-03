@@ -174,8 +174,8 @@ export function Article() {
         </li>
       </BlogList>
       <BlogCallout>
-        Responza is launching soon as a mobile app. Join the waitlist to be among the first to try it with your
-        actual customers. <BlogLink to="/#pricing">Compare planned plans</BlogLink>.
+        Get Responza on Google Play and try it with your actual customers.{' '}
+        <BlogLink to="/#pricing">Compare plans</BlogLink>.
       </BlogCallout>
 
       <BlogH2>The short answer</BlogH2>

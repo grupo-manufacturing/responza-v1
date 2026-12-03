@@ -153,8 +153,8 @@ export function Article() {
         well as anyone else.
       </BlogP>
       <BlogP>
-        If you'd like in-chat translation together with AI draft replies for WhatsApp and Instagram, Responza is
-        launching soon as a mobile app. <BlogLink to="/#pricing">See planned pricing</BlogLink> and join the waitlist.
+        If you'd like in-chat translation together with AI draft replies for WhatsApp and Instagram, get Responza on
+        Google Play. <BlogLink to="/#pricing">See pricing</BlogLink>.
       </BlogP>
     </>
   )
