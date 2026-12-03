@@ -1,11 +1,10 @@
-import { LIVE_CHANNELS, PLAY_STORE_URL, ROADMAP_CHANNELS } from '@/features/landing/constants'
+import { LIVE_CHANNELS, PLAY_STORE_URL } from '@/features/landing/constants'
 import {
   MetaTechProviderBadge,
   PhoneMockup,
   PhoneScreenImage,
   PlayStoreButton,
   Reveal,
-  SectionBadge,
   SparkleIcon,
 } from '@/shared/ui/brand-ui'
 
@@ -51,7 +50,7 @@ export function LandingHero() {
             <h1 className="mt-6 text-[2.2rem] leading-[1.04] min-[400px]:text-[2.5rem] font-semibold tracking-[-0.045em] text-ink sm:text-7xl lg:text-[5rem]">
               Every customer chat.
               <br />
-              <span className="text-accent-gradient">One AI inbox.</span>
+              <span className="text-accent-gradient">One Inbox.</span>
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-xl sm:leading-relaxed">
@@ -59,7 +58,25 @@ export function LandingHero() {
               and summarises chats, so you answer customers in seconds, not hours.
             </p>
 
-            <div className="mt-8 flex w-full max-w-md flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center sm:justify-center">
+            <div className="mt-8 flex w-full max-w-md flex-col items-center gap-4">
+              <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Two integrations, one inbox</p>
+              <ul className="flex flex-wrap items-center justify-center gap-2" aria-label="Integrations">
+                {LIVE_CHANNELS.map((channel) => (
+                  <li key={channel.platform} className="flex items-center">
+                    <span className="card-surface flex items-center gap-2.5 rounded-full py-1.5 pr-4 pl-1.5 shadow-soft">
+                      <img
+                        src={channel.logo}
+                        alt=""
+                        width={28}
+                        height={28}
+                        className="h-7 w-7 rounded-full bg-white object-contain p-0.5 ring-1 ring-border"
+                        aria-hidden
+                      />
+                      <span className="text-sm font-medium text-on-dark">{channel.label}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
               <PlayStoreButton href={PLAY_STORE_URL} />
             </div>
           </Reveal>
@@ -132,57 +149,6 @@ export function LandingHero() {
             </FloatingChip>
           </div>
         </Reveal>
-      </section>
-
-      <section className="relative border-y border-border-dark bg-surface-dark/60 py-14 sm:py-16">
-        <div className="mx-auto max-w-5xl px-4 text-center sm:px-6">
-          <Reveal>
-            <SectionBadge>Channels</SectionBadge>
-            <h2 className="mt-5 text-2xl font-semibold tracking-[-0.03em] text-ink sm:text-3xl">
-              Connect the channels your customers already use.
-            </h2>
-          </Reveal>
-
-          <Reveal delay={100} className="mt-9 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-            {LIVE_CHANNELS.map((channel) => (
-              <div
-                key={channel.platform}
-                className="card-surface flex items-center gap-3 rounded-2xl py-3 pr-6 pl-3.5 shadow-soft"
-              >
-                <img src={channel.logo} alt="" width={36} height={36} className="h-9 w-9 object-contain" aria-hidden />
-                <div className="text-left">
-                  <p className="text-sm font-medium text-on-dark">{channel.label}</p>
-                  <p className="flex items-center gap-1.5 text-[11px] text-accent">
-                    <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
-                    Live
-                  </p>
-                </div>
-              </div>
-            ))}
-          </Reveal>
-
-          <Reveal delay={180} className="mt-8">
-            <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">On the roadmap</p>
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2.5">
-              {ROADMAP_CHANNELS.map((channel) => (
-                <div
-                  key={channel.platform}
-                  className="flex items-center gap-2 rounded-full border border-border-dark bg-ink/[0.03] py-1.5 pr-3.5 pl-2 text-xs text-on-dark-muted"
-                >
-                  <img
-                    src={channel.logo}
-                    alt=""
-                    width={20}
-                    height={20}
-                    className="h-5 w-5 rounded-full bg-white object-contain p-0.5 ring-1 ring-border"
-                    aria-hidden
-                  />
-                  {channel.label}
-                </div>
-              ))}
-            </div>
-          </Reveal>
-        </div>
       </section>
     </>
   )
