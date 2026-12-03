@@ -62,7 +62,7 @@ export function LandingHero() {
               <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Two integrations, one inbox</p>
               <ul className="flex flex-wrap items-center justify-center gap-2" aria-label="Integrations">
                 {LIVE_CHANNELS.map((channel) => (
-                  <li key={channel.platform} className="flex items-center">
+                  <li key={channel.platform}>
                     <span className="card-surface flex items-center gap-2.5 rounded-full py-1.5 pr-4 pl-1.5 shadow-soft">
                       <img
                         src={channel.logo}
