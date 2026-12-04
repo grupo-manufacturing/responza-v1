@@ -20,6 +20,10 @@ function formatInr(amount: number): string {
   }).format(amount)
 }
 
+function discountPercent(originalAmount: number, amount: number): number {
+  return Math.round(((originalAmount - amount) / originalAmount) * 100)
+}
+
 export function LandingPricing() {
   return (
     <section id="pricing" className="relative scroll-mt-16 overflow-hidden py-20 sm:py-28">
@@ -66,9 +70,22 @@ export function LandingPricing() {
                   )}
                 </div>
 
-                <p className="relative mt-5 flex items-end gap-1.5">
+                <p className="relative mt-5 flex items-center gap-2.5">
+                  <del className="text-lg text-ink-faint">
+                    <span className="sr-only">Original price </span>
+                    {formatInr(plan.originalAmountInr)}
+                  </del>
+                  <span className="rounded-full bg-accent/15 px-2.5 py-1 text-xs font-semibold text-accent">
+                    {discountPercent(plan.originalAmountInr, plan.amountInr)}% OFF
+                  </span>
+                </p>
+                <p className="relative mt-2 flex items-end gap-1.5">
                   <span className="text-5xl font-semibold tracking-[-0.04em] text-ink">{formatInr(plan.amountInr)}</span>
                   <span className="pb-1.5 text-sm text-ink-muted">{billingIntervalSuffix(plan.interval)}</span>
+                </p>
+                <p className="relative mt-2 text-sm font-semibold text-accent">
+                  You save {formatInr(plan.originalAmountInr - plan.amountInr)} every{' '}
+                  {plan.interval === 'yearly' ? 'year' : 'month'}
                 </p>
                 <p className="relative mt-1 text-xs text-ink-faint">
                   {conversationQuotaLabel(plan.interval, plan.conversationLimit)} · GST included

@@ -52,7 +52,7 @@ export function SiteHeader() {
           scrolled ? 'invisible h-0' : 'h-9',
         ].join(' ')}
       >
-        <span>Save ₹989 with our annual plan</span>
+        <span>Get 50% off on all plans</span>
         <span className="underline underline-offset-2">See pricing</span>
       </a>
       <div className="px-3 pt-3 sm:px-6 sm:pt-4">

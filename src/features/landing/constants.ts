@@ -149,6 +149,7 @@ export const PRICING_PLANS = [
     key: 'monthly',
     label: 'Monthly',
     amountInr: 499,
+    originalAmountInr: 999,
     conversationLimit: 1_000,
     interval: 'monthly' as const,
     highlight: false,
@@ -159,11 +160,12 @@ export const PRICING_PLANS = [
     key: 'annual',
     label: 'Annual',
     amountInr: 4_999,
+    originalAmountInr: 9_999,
     conversationLimit: 30_000,
     interval: 'yearly' as const,
     highlight: true,
     description: 'Best value. A full year of Responza with 2.5× the conversations of twelve monthly plans.',
-    badge: 'Save ₹989 a year',
+    badge: 'Best value',
   },
 ] as const
 
