@@ -30,7 +30,7 @@ function FloatingChip({
 export function LandingHero() {
   return (
     <>
-      <section className="relative overflow-hidden pt-28 sm:pt-32">
+      <section className="relative overflow-hidden pt-37 sm:pt-41">
         {/* atmosphere */}
         <div className="bg-grid-dark mask-fade-grid pointer-events-none absolute inset-0" aria-hidden />
         <div

@@ -1,11 +1,21 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import { Link } from 'react-router-dom'
 
 import { NAV_LINKS, PLAY_STORE_URL } from '@/features/landing/constants'
 import { LEGAL_FOOTER_LINKS } from '@/features/landing/legal.constants'
 import { LandingButton, LandingLogo, PlayIcon, ThemeToggle, Wordmark } from '@/shared/ui/brand-ui'
 
+function subscribeToScroll(onChange: () => void) {
+  window.addEventListener('scroll', onChange, { passive: true })
+  return () => window.removeEventListener('scroll', onChange)
+}
+
 export function SiteHeader() {
+  const scrolled = useSyncExternalStore(
+    subscribeToScroll,
+    () => window.scrollY > 8,
+    () => false,
+  )
   const [menuOpen, setMenuOpen] = useState(false)
   const closeMenu = () => setMenuOpen(false)
 
@@ -33,79 +43,92 @@ export function SiteHeader() {
   }, [menuOpen])
 
   return (
-    <header className="fixed top-0 right-0 left-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
-      <div
+    <header className="fixed top-0 right-0 left-0 z-50">
+      <a
+        href="/#pricing"
+        onClick={closeMenu}
         className={[
-          'glass-strong mx-auto max-w-6xl rounded-2xl shadow-soft lg:rounded-[var(--radius-pill)]',
-          menuOpen ? 'shadow-card' : '',
+          'flex items-center justify-center gap-2 overflow-hidden bg-brand px-3 text-xs font-semibold whitespace-nowrap text-black transition-all duration-300 sm:text-sm',
+          scrolled ? 'invisible h-0' : 'h-9',
         ].join(' ')}
       >
-        <div className="flex h-14 items-center gap-3 px-4 sm:gap-4 sm:px-6">
-          <div className="min-w-0 shrink-0">
-            <LandingLogo className="h-[13px] sm:h-[15px]" />
-          </div>
+        <span>Save ₹989 with our annual plan</span>
+        <span className="underline underline-offset-2">See pricing</span>
+      </a>
+      <div className="px-3 pt-3 sm:px-6 sm:pt-4">
+        <div
+          className={[
+            'glass-strong mx-auto max-w-6xl rounded-2xl shadow-soft lg:rounded-[var(--radius-pill)]',
+            menuOpen ? 'shadow-card' : '',
+          ].join(' ')}
+        >
+          <div className="flex h-14 items-center gap-3 px-4 sm:gap-4 sm:px-6">
+            <div className="min-w-0 shrink-0">
+              <LandingLogo className="h-[13px] sm:h-[15px]" />
+            </div>
 
-          <nav className="hidden items-center justify-center gap-7 lg:flex lg:flex-1" aria-label="Primary">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="text-sm text-on-dark-muted transition-colors hover:text-on-dark"
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
-
-          <div className="hidden shrink-0 items-center gap-2 lg:flex">
-            <ThemeToggle />
-            <LandingButton to={PLAY_STORE_URL} variant="primary" className="py-2">
-              <PlayIcon className="h-4 w-4" />
-              Get the app
-            </LandingButton>
-          </div>
-
-          <ThemeToggle className="ml-auto lg:hidden" />
-          <button
-            type="button"
-            onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex shrink-0 rounded-lg p-2 text-on-dark-muted touch-manipulation hover:text-on-dark lg:hidden"
-            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-            aria-expanded={menuOpen}
-            aria-controls="site-mobile-nav"
-          >
-            <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
-              {menuOpen ? (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              ) : (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 8h16M4 16h16" />
-              )}
-            </svg>
-          </button>
-        </div>
-
-        {menuOpen && (
-          <div id="site-mobile-nav" className="border-t border-border-dark px-4 py-3 lg:hidden">
-            <nav className="flex flex-col gap-1" aria-label="Mobile">
+            <nav className="hidden items-center justify-center gap-7 lg:flex lg:flex-1" aria-label="Primary">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  onClick={closeMenu}
-                  className="rounded-lg px-3 py-3 text-[15px] text-on-dark-muted hover:bg-ink/5 hover:text-on-dark"
+                  className="text-sm text-on-dark-muted transition-colors hover:text-on-dark"
                 >
                   {link.label}
                 </a>
               ))}
             </nav>
-            <div className="mt-3 flex flex-col gap-2 border-t border-border-dark pt-3">
-              <LandingButton to={PLAY_STORE_URL} variant="primary" className="w-full" onClick={closeMenu}>
+
+            <div className="hidden shrink-0 items-center gap-2 lg:flex">
+              <ThemeToggle />
+              <LandingButton to={PLAY_STORE_URL} variant="primary" className="py-2">
                 <PlayIcon className="h-4 w-4" />
-                Get Early Access
+                Get the app
               </LandingButton>
             </div>
+
+            <ThemeToggle className="ml-auto lg:hidden" />
+            <button
+              type="button"
+              onClick={() => setMenuOpen((prev) => !prev)}
+              className="inline-flex shrink-0 rounded-lg p-2 text-on-dark-muted touch-manipulation hover:text-on-dark lg:hidden"
+              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={menuOpen}
+              aria-controls="site-mobile-nav"
+            >
+              <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
+                {menuOpen ? (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                ) : (
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 8h16M4 16h16" />
+                )}
+              </svg>
+            </button>
           </div>
-        )}
+
+          {menuOpen && (
+            <div id="site-mobile-nav" className="border-t border-border-dark px-4 py-3 lg:hidden">
+              <nav className="flex flex-col gap-1" aria-label="Mobile">
+                {NAV_LINKS.map((link) => (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    onClick={closeMenu}
+                    className="rounded-lg px-3 py-3 text-[15px] text-on-dark-muted hover:bg-ink/5 hover:text-on-dark"
+                  >
+                    {link.label}
+                  </a>
+                ))}
+              </nav>
+              <div className="mt-3 flex flex-col gap-2 border-t border-border-dark pt-3">
+                <LandingButton to={PLAY_STORE_URL} variant="primary" className="w-full" onClick={closeMenu}>
+                  <PlayIcon className="h-4 w-4" />
+                  Get Early Access
+                </LandingButton>
+              </div>
+            </div>
+          )}
+        </div>
       </div>
     </header>
   )

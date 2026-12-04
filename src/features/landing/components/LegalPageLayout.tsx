@@ -63,7 +63,7 @@ export function LegalPageLayout({
     <div className="min-h-screen bg-surface-light">
       <SiteHeader />
 
-      <main className="mx-auto max-w-3xl px-4 pt-32 pb-16 sm:px-6 sm:pt-40 sm:pb-24">
+      <main className="mx-auto max-w-3xl px-4 pt-41 pb-16 sm:px-6 sm:pt-49 sm:pb-24">
         <p className="text-xs font-medium tracking-[0.16em] text-accent uppercase">Legal</p>
         <h1 className="mt-3 text-4xl font-semibold tracking-[-0.035em] text-ink sm:text-5xl">{title}</h1>
         <p className="mt-4 text-sm text-ink-muted">
