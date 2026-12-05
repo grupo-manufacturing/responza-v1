@@ -144,6 +144,9 @@ export const TRUST_POINTS = [
   },
 ] as const
 
+/** Early-access launch pricing deadline shown in the pricing countdown. */
+export const PRICING_OFFER_ENDS_AT = '2026-12-19T23:59:59+05:30'
+
 export const PRICING_PLANS = [
   {
     key: 'monthly',
