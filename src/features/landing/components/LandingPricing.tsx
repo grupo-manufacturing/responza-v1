@@ -122,7 +122,6 @@ export function LandingPricing() {
         <Reveal delay={200}>
           <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-relaxed text-ink-faint">
             New accounts get a free trial. Subscriptions are billed through Google Play and renew until you cancel.
-            Early-access pricing may change before the public launch.
           </p>
         </Reveal>
       </div>

@@ -50,7 +50,7 @@ export const BLOG_POSTS = [
       },
       {
         q: 'How much does a WhatsApp and Instagram inbox tool cost in India?',
-        a: 'It varies a lot between providers. Responza, launching soon as a mobile app, plans to start at ₹499 per month for 1,000 conversations with GST included.',
+        a: 'It varies a lot between providers. Responza, a mobile app on Google Play, starts at ₹499 per month for 1,000 conversations with GST included.',
       },
     ],
   },
@@ -76,7 +76,7 @@ export const BLOG_POSTS = [
       },
       {
         q: 'Can I use WhatsApp Business and Instagram together in one inbox?',
-        a: 'Not in the official apps. You need a tool that connects to both. Responza, launching soon, brings WhatsApp and Instagram into one mobile inbox that shows what needs a reply.',
+        a: 'Not in the official apps. You need a tool that connects to both. Responza, available on Google Play, brings WhatsApp and Instagram into one mobile inbox that shows what needs a reply.',
       },
       {
         q: 'When should a small business move beyond the WhatsApp Business app?',

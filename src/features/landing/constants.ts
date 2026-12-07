@@ -1,4 +1,4 @@
-/** Google Play Early Access listing. Swap for the production listing URL once the app is public. */
+/** Official Google Play listing for the production app. */
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=in.responza.app'
 
 export const NAV_LINKS = [
@@ -94,7 +94,7 @@ export const HOW_IT_WORKS = [
   {
     step: '01',
     title: 'Install the app',
-    description: 'Get Early Access on Google Play and create your account in a minute.',
+    description: 'Get Responza on Google Play and create your account in a minute.',
   },
   {
     step: '02',
@@ -143,7 +143,7 @@ export const TRUST_POINTS = [
   },
 ] as const
 
-/** Early-access launch pricing deadline shown in the pricing countdown. */
+/** Launch offer deadline shown in the promo banner countdown. */
 export const PRICING_OFFER_ENDS_AT = '2026-12-19T23:59:59+05:30'
 
 export const PRICING_PLANS = [
@@ -186,7 +186,7 @@ export const LANDING_FAQS = [
   },
   {
     q: 'Is the app available yet?',
-    a: 'Responza is in Early Access on Google Play, so you can install and use it today. The public launch follows soon.',
+    a: 'Yes. Responza is live on Google Play, so you can install and use it today.',
   },
   {
     q: 'How do I get the app?',
@@ -206,7 +206,7 @@ export const LANDING_FAQS = [
   },
   {
     q: 'How much does Responza cost?',
-    a: 'Plans are ₹499 a month for 1,000 conversations or ₹4,999 a year for 30,000 conversations. Both include every feature and GST, are billed through Google Play, and new accounts get a free trial. Pricing may change before the public launch.',
+    a: 'Plans are ₹499 a month for 1,000 conversations or ₹4,999 a year for 30,000 conversations. Both include every feature and GST, are billed through Google Play, and new accounts get a free trial.',
   },
   {
     q: 'Will Responza work with IndiaMART or Tally?',

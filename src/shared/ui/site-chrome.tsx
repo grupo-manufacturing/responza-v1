@@ -158,7 +158,7 @@ export function SiteHeader() {
               <div className="mt-3 flex flex-col gap-2 border-t border-border-dark pt-3">
                 <LandingButton to={PLAY_STORE_URL} variant="primary" className="w-full" onClick={closeMenu}>
                   <PlayIcon className="h-4 w-4" />
-                  Get Early Access
+                  Get the app
                 </LandingButton>
               </div>
             </div>
@@ -190,7 +190,7 @@ export function SiteFooter() {
               className="mt-6 inline-flex items-center gap-2 rounded-[var(--radius-pill)] border border-border-dark bg-ink/[0.04] px-4 py-2 text-sm text-on-dark transition-colors hover:bg-ink/10"
             >
               <PlayIcon className="h-4 w-4" />
-              Early Access on Google Play
+              Get it on Google Play
             </a>
           </div>
 
@@ -204,7 +204,7 @@ export function SiteFooter() {
 
           <FooterColumn title="Get started">
             <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
-              Google Play (Early Access)
+              Google Play
             </a>
             <a href="mailto:contact@responza.in">contact@responza.in</a>
           </FooterColumn>
