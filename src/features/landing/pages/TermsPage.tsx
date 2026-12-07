@@ -24,7 +24,7 @@ export function TermsPage() {
   usePageMeta(SEO_PAGES.terms)
 
   return (
-    <LegalPageLayout title="Terms & Conditions" lastUpdated="November 16, 2026" dateLabel="Effective Date">
+    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 7, 2026" dateLabel="Effective Date">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           These Terms &amp; Conditions (&quot;Terms&quot;) are a legal agreement between you
@@ -55,6 +55,8 @@ export function TermsPage() {
           items={[
             'Connecting WhatsApp Business and Instagram business messaging',
             'A unified inbox to read and reply to customer conversations',
+            'Sharing locations and contacts in a chat',
+            'Quoted replies',
             'AI-assisted tools such as draft replies, conversation summaries, translation, and an in-app assistant',
             'Optional Responza Pro subscription features gated behind a free trial and/or paid plan',
           ]}
@@ -182,6 +184,7 @@ export function TermsPage() {
             'You are responsible for lawful use of End Customer data',
             'You must obtain any required consents/opt-ins for messaging',
             'You should maintain your own privacy disclosures for your customers',
+            'When you share a contact or your location through the Service, you confirm that you have the right to share that information',
             'You will comply with applicable law, including India’s Digital Personal Data Protection Act, 2023 where it applies',
           ]}
         />

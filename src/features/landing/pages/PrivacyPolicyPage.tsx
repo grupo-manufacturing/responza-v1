@@ -24,7 +24,7 @@ export function PrivacyPolicyPage() {
   usePageMeta(SEO_PAGES.privacy)
 
   return (
-    <LegalPageLayout title="Privacy Policy" lastUpdated="November 16, 2026">
+    <LegalPageLayout title="Privacy Policy" lastUpdated="December 7, 2026">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           This Privacy Policy describes how Grupo Technologies Private Limited (&quot;Company&quot;,
@@ -130,7 +130,18 @@ export function PrivacyPolicyPage() {
           </p>
         </LegalSubsection>
 
-        <LegalSubsection title="4.6 Subscription and billing data">
+        <LegalSubsection title="4.6 Location and contacts">
+          <p>
+            If you choose to share your location or a contact in a chat, the app reads your
+            device&apos;s current location, or the one contact you pick, only when you tap Location or
+            Contact and confirm. We never read your full contact list, never write to your contacts,
+            and never track your location in the background. The shared location (coordinates and
+            address) or contact (name and phone numbers) is sent to the messaging channel you are
+            using, such as WhatsApp, and is stored in your conversation history under Section 10.
+          </p>
+        </LegalSubsection>
+
+        <LegalSubsection title="4.7 Subscription and billing data">
           <p>
             Subscriptions are sold through Google Play Billing and managed with RevenueCat. We store
             subscription status on your Account (for example product identifier, expiry, whether it
@@ -142,7 +153,7 @@ export function PrivacyPolicyPage() {
           </p>
         </LegalSubsection>
 
-        <LegalSubsection title="4.7 Website cookies">
+        <LegalSubsection title="4.8 Website cookies">
           <p>
             Our website may use necessary cookies for basic operation and preferences. The mobile
             app does not rely on website cookies for core inbox features.
@@ -183,7 +194,8 @@ export function PrivacyPolicyPage() {
         <p>
           When you use AI features, relevant conversation text and related context may be sent to
           our AI service provider (currently OpenAI) to generate outputs such as drafts, summaries,
-          translations, or assistant replies.
+          translations, or assistant replies. This includes any shared locations and contacts in a
+          conversation when you use AI features on it.
         </p>
         <p>
           That content is processed to provide the feature you requested. Do not use Responza AI
