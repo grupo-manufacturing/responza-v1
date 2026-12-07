@@ -1,9 +1,40 @@
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { Link } from 'react-router-dom'
 
-import { NAV_LINKS, PLAY_STORE_URL } from '@/features/landing/constants'
+import { NAV_LINKS, PLAY_STORE_URL, PRICING_OFFER_ENDS_AT } from '@/features/landing/constants'
 import { LEGAL_FOOTER_LINKS } from '@/features/landing/legal.constants'
+import { useOfferCountdown } from '@/features/landing/useOfferCountdown'
 import { LandingButton, LandingLogo, PlayIcon, ThemeToggle, Wordmark } from '@/shared/ui/brand-ui'
+
+function pad2(value: number | undefined): string {
+  return value === undefined ? '--' : value.toString().padStart(2, '0')
+}
+
+function CountdownUnit({ value, unit }: { readonly value: string; readonly unit: string }) {
+  return (
+    <span className="rounded-md bg-black/10 px-1.5 py-0.5">
+      {value}
+      <span className="ml-px font-medium text-black/60">{unit}</span>
+    </span>
+  )
+}
+
+function OfferCountdown() {
+  const countdown = useOfferCountdown(PRICING_OFFER_ENDS_AT)
+  if (countdown?.expired === true) return null
+
+  return (
+    <span className="flex items-center gap-2">
+      <span className="hidden font-medium text-black/70 sm:inline">Ends in</span>
+      <span className="flex items-center gap-1 tabular-nums" role="timer" aria-label="Time left on the offer">
+        <CountdownUnit value={pad2(countdown?.days)} unit="d" />
+        <CountdownUnit value={pad2(countdown?.hours)} unit="h" />
+        <CountdownUnit value={pad2(countdown?.minutes)} unit="m" />
+        <CountdownUnit value={pad2(countdown?.seconds)} unit="s" />
+      </span>
+    </span>
+  )
+}
 
 function subscribeToScroll(onChange: () => void) {
   window.addEventListener('scroll', onChange, { passive: true })
@@ -48,12 +79,16 @@ export function SiteHeader() {
         href="/#pricing"
         onClick={closeMenu}
         className={[
-          'flex items-center justify-center gap-2 overflow-hidden bg-brand px-3 text-xs font-semibold whitespace-nowrap text-black transition-all duration-300 sm:text-sm',
-          scrolled ? 'invisible h-0' : 'h-9',
+          'flex items-center justify-center gap-3 overflow-hidden bg-brand px-3 text-xs font-semibold whitespace-nowrap text-black transition-all duration-300 sm:gap-4 sm:text-sm',
+          scrolled ? 'invisible h-0' : 'h-10',
         ].join(' ')}
       >
-        <span>Get 50% off on all plans</span>
-        <span className="underline underline-offset-2">See pricing</span>
+        <span>
+          <span className="sm:hidden">50% off all plans</span>
+          <span className="hidden sm:inline">Get 50% off on all plans</span>
+        </span>
+        <OfferCountdown />
+        <span className="hidden underline underline-offset-2 sm:inline">See pricing</span>
       </a>
       <div className="px-3 pt-3 sm:px-6 sm:pt-4">
         <div

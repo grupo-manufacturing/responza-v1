@@ -1,21 +1,7 @@
-import { useEffect, useState } from 'react'
-import {
-  PLAN_FEATURES,
-  PLAY_STORE_URL,
-  PRICING_OFFER_ENDS_AT,
-  PRICING_PLANS,
-} from '@/features/landing/constants'
+import { PLAN_FEATURES, PLAY_STORE_URL, PRICING_PLANS } from '@/features/landing/constants'
 import { CheckIcon, LandingButton, PlayIcon, Reveal, SectionHeading } from '@/shared/ui/brand-ui'
 
 type BillingPlanInterval = 'monthly' | 'yearly'
-
-type CountdownParts = {
-  readonly days: number
-  readonly hours: number
-  readonly minutes: number
-  readonly seconds: number
-  readonly expired: boolean
-}
 
 function billingIntervalSuffix(interval: BillingPlanInterval): string {
   return interval === 'yearly' ? '/year' : '/month'
@@ -38,95 +24,6 @@ function discountPercent(originalAmount: number, amount: number): number {
   return Math.round(((originalAmount - amount) / originalAmount) * 100)
 }
 
-function getCountdownParts(endsAtMs: number, nowMs: number): CountdownParts {
-  const remainingMs = Math.max(0, endsAtMs - nowMs)
-  const totalSeconds = Math.floor(remainingMs / 1000)
-
-  return {
-    days: Math.floor(totalSeconds / 86_400),
-    hours: Math.floor((totalSeconds % 86_400) / 3_600),
-    minutes: Math.floor((totalSeconds % 3_600) / 60),
-    seconds: totalSeconds % 60,
-    expired: remainingMs <= 0,
-  }
-}
-
-function pad2(value: number): string {
-  return value.toString().padStart(2, '0')
-}
-
-function useOfferCountdown(endsAtIso: string): CountdownParts {
-  const endsAtMs = Date.parse(endsAtIso)
-  const [parts, setParts] = useState(() => getCountdownParts(endsAtMs, Date.now()))
-
-  useEffect(() => {
-    if (Number.isNaN(endsAtMs)) return
-
-    const tick = () => setParts(getCountdownParts(endsAtMs, Date.now()))
-    tick()
-
-    const id = window.setInterval(tick, 1000)
-    return () => window.clearInterval(id)
-  }, [endsAtMs])
-
-  return parts
-}
-
-function CountdownUnit({ value, label }: { readonly value: string; readonly label: string }) {
-  return (
-    <div className="flex min-w-[3.25rem] flex-col items-center gap-1.5 sm:min-w-[3.75rem]">
-      <span className="flex h-11 w-full items-center justify-center rounded-xl border border-accent-warm/25 bg-accent-warm/10 font-semibold tabular-nums tracking-tight text-ink sm:h-12 sm:text-lg">
-        {value}
-      </span>
-      <span className="text-[10px] font-medium tracking-[0.14em] text-ink-faint uppercase">{label}</span>
-    </div>
-  )
-}
-
-function PricingOfferTimer() {
-  const { days, hours, minutes, seconds, expired } = useOfferCountdown(PRICING_OFFER_ENDS_AT)
-
-  return (
-    <Reveal delay={80}>
-      <div className="mx-auto mt-10 flex max-w-xl flex-col items-center gap-4 rounded-[var(--radius-card)] border border-accent-warm/20 bg-accent-warm/[0.06] px-5 py-5 sm:px-7">
-        <div className="flex items-center gap-2.5">
-          <span className="relative flex h-2 w-2">
-            <span className="absolute inset-0 animate-ping-ring rounded-full bg-accent-warm" />
-            <span className="relative h-2 w-2 rounded-full bg-accent-warm" />
-          </span>
-          <p className="text-sm font-semibold text-accent-warm">
-            {expired ? 'Early-access pricing ending soon' : 'Early-access price ends in'}
-          </p>
-        </div>
-
-        {!expired && (
-          <div className="flex items-end gap-2 sm:gap-3" role="timer" aria-live="polite" aria-atomic="true">
-            <CountdownUnit value={pad2(days)} label="Days" />
-            <span className="pb-6 text-lg font-semibold text-accent-warm/70" aria-hidden>
-              :
-            </span>
-            <CountdownUnit value={pad2(hours)} label="Hours" />
-            <span className="pb-6 text-lg font-semibold text-accent-warm/70" aria-hidden>
-              :
-            </span>
-            <CountdownUnit value={pad2(minutes)} label="Mins" />
-            <span className="pb-6 text-lg font-semibold text-accent-warm/70" aria-hidden>
-              :
-            </span>
-            <CountdownUnit value={pad2(seconds)} label="Secs" />
-          </div>
-        )}
-
-        {expired && (
-          <p className="text-center text-xs leading-relaxed text-ink-muted">
-            Lock in today’s rates before public launch pricing takes over.
-          </p>
-        )}
-      </div>
-    </Reveal>
-  )
-}
-
 export function LandingPricing() {
   return (
     <section id="pricing" className="relative scroll-mt-16 overflow-hidden py-20 sm:py-28">
@@ -144,8 +41,6 @@ export function LandingPricing() {
           }
           description="Pick monthly or save with annual. Only the conversation quota changes, never the features."
         />
-
-        <PricingOfferTimer />
 
         <div className="mx-auto mt-14 grid max-w-4xl gap-5 md:grid-cols-2">
           {PRICING_PLANS.map((plan, index) => (

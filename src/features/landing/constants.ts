@@ -12,16 +12,15 @@ export const NAV_LINKS = [
 export type LandingPlatform = 'whatsapp' | 'instagram' | 'indiamart' | 'gmail' | 'tally' | 'shopify' | 'tiktok'
 
 export const LIVE_CHANNELS = [
-  { platform: 'whatsapp', label: 'WhatsApp Business', logo: '/whatsapp.webp' },
-  { platform: 'instagram', label: 'Instagram DMs', logo: '/instagram.webp' },
+  { platform: 'whatsapp', label: 'WhatsApp Business', logo: '/whatsapp.webp', kind: 'Customer chats' },
+  { platform: 'instagram', label: 'Instagram DMs', logo: '/instagram.webp', kind: 'Direct messages' },
 ] as const
 
 export const ROADMAP_CHANNELS = [
-  { platform: 'indiamart', label: 'IndiaMART', logo: '/indiamart.webp' },
-  { platform: 'gmail', label: 'Gmail', logo: '/gmail.webp' },
-  { platform: 'tally', label: 'Tally', logo: '/tally.webp' },
-  { platform: 'shopify', label: 'Shopify', logo: '/shopify.webp' },
-  { platform: 'tiktok', label: 'TikTok', logo: '/tiktok.webp' },
+  { platform: 'gmail', label: 'Gmail', logo: '/gmail.webp', kind: 'Email' },
+  { platform: 'indiamart', label: 'IndiaMART', logo: '/indiamart.webp', kind: 'B2B enquiries' },
+  { platform: 'tally', label: 'Tally', logo: '/tally.webp', kind: 'Accounting' },
+  { platform: 'shopify', label: 'Shopify', logo: '/shopify.webp', kind: 'Online store' },
 ] as const
 
 export type ShowcaseTone = 'mint' | 'violet' | 'amber' | 'sky'
@@ -218,11 +217,3 @@ export const LANDING_FAQS = [
     a: 'Responza is a Meta Tech Provider with Advanced Access, which is how it connects to WhatsApp Business and Instagram. It is an independent product and is not endorsed or sponsored by Meta, WhatsApp or Instagram.',
   },
 ] as const
-
-/** YouTube Shorts video about Responza (https://youtube.com/shorts/7d52P3l-Cfc). */
-export const LANDING_YOUTUBE_SHORT_ID = '7d52P3l-Cfc'
-
-export const LANDING_YOUTUBE_SHORT_URL = `https://www.youtube.com/shorts/${LANDING_YOUTUBE_SHORT_ID}`
-
-export const LANDING_YOUTUBE_SHORT_EMBED_URL =
-  `https://www.youtube-nocookie.com/embed/${LANDING_YOUTUBE_SHORT_ID}?rel=0&modestbranding=1&playsinline=1`

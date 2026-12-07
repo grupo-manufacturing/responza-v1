@@ -6,12 +6,12 @@ import { usePageMeta } from '@/shared/seo/usePageMeta'
 import { SiteFooter, SiteHeader } from '@/shared/ui/site-chrome'
 
 import { LandingClosing } from '../components/LandingClosing'
+import { LandingComingSoon } from '../components/LandingComingSoon'
 import { LandingFeatures } from '../components/LandingFeatures'
 import { LandingHero } from '../components/LandingHero'
 import { LandingHowItWorks } from '../components/LandingHowItWorks'
 import { LandingPricing } from '../components/LandingPricing'
 import { LandingTrust } from '../components/LandingTrust'
-import { LandingWatch } from '../components/LandingWatch'
 
 export function LandingPage() {
   const location = useLocation()
@@ -31,7 +31,7 @@ export function LandingPage() {
         <LandingFeatures />
         <LandingHowItWorks />
         <LandingTrust />
-        <LandingWatch />
+        <LandingComingSoon />
         <LandingPricing />
         <LandingClosing />
       </main>
