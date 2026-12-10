@@ -14,10 +14,10 @@ export type LandingPlatform = 'whatsapp' | 'instagram' | 'indiamart' | 'gmail' |
 export const LIVE_CHANNELS = [
   { platform: 'whatsapp', label: 'WhatsApp Business', logo: '/whatsapp.webp', kind: 'Customer chats' },
   { platform: 'instagram', label: 'Instagram DMs', logo: '/instagram.webp', kind: 'Direct messages' },
+  { platform: 'gmail', label: 'Gmail', logo: '/gmail.webp', kind: 'Email' },
 ] as const
 
 export const ROADMAP_CHANNELS = [
-  { platform: 'gmail', label: 'Gmail', logo: '/gmail.webp', kind: 'Email' },
   { platform: 'indiamart', label: 'IndiaMART', logo: '/indiamart.webp', kind: 'B2B enquiries' },
   { platform: 'tally', label: 'Tally', logo: '/tally.webp', kind: 'Accounting' },
   { platform: 'shopify', label: 'Shopify', logo: '/shopify.webp', kind: 'Online store' },
@@ -210,7 +210,7 @@ export const LANDING_FAQS = [
   },
   {
     q: 'Will Responza work with IndiaMART or Tally?',
-    a: 'WhatsApp Business and Instagram are supported today. IndiaMART, Gmail, Tally, Shopify and TikTok are on our roadmap.',
+    a: 'WhatsApp Business, Instagram and Gmail are supported today. IndiaMART, Tally and Shopify are on our roadmap.',
   },
   {
     q: 'Is Responza connected to Meta?',

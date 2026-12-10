@@ -52,10 +52,10 @@ export function LandingComingSoon() {
           tone="violet"
           title={
             <>
-              Two channels today. <span className="text-accent-gradient">Four more on the way.</span>
+              Three channels today. <span className="text-accent-gradient">Three more on the way.</span>
             </>
           }
-          description="Gmail, IndiaMART, Tally and Shopify are next on the roadmap, joining WhatsApp Business and Instagram in the same inbox."
+          description="IndiaMART, Tally and Shopify are next on the roadmap, joining WhatsApp Business, Instagram and Gmail in the same inbox."
         />
 
         <Reveal delay={120}>

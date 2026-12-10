@@ -24,7 +24,7 @@ export function TermsPage() {
   usePageMeta(SEO_PAGES.terms)
 
   return (
-    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 7, 2026" dateLabel="Effective Date">
+    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 10, 2026" dateLabel="Effective Date">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           These Terms &amp; Conditions (&quot;Terms&quot;) are a legal agreement between you
@@ -53,17 +53,17 @@ export function TermsPage() {
         <p>Responza is an AI-powered inbox for businesses. Current core features include:</p>
         <LegalList
           items={[
-            'Connecting WhatsApp Business and Instagram business messaging',
+            'Connecting WhatsApp Business, Instagram business messaging, and Gmail',
             'A unified inbox to read and reply to customer conversations',
             'Sharing locations and contacts in a chat',
             'Quoted replies',
-            'AI-assisted tools such as draft replies, conversation summaries, translation, and an in-app assistant',
+            'AI-assisted tools such as draft replies, conversation summaries, translation, and an in-app assistant (not available for Gmail)',
             'Optional Responza Pro subscription features gated behind a free trial and/or paid plan',
           ]}
         />
         <p>
-          Some integrations (for example IndiaMART or Gmail) may appear as &quot;Coming soon&quot; and
-          are not part of the Service until enabled and connected.
+          Some integrations (for example IndiaMART) may appear as &quot;Coming soon&quot; and are not
+          part of the Service until enabled and connected.
         </p>
         <p>
           Responza is independent and is not affiliated with, endorsed, or sponsored by Meta,

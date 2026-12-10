@@ -59,7 +59,7 @@ export function LandingHero() {
             </p>
 
             <div className="mt-8 flex w-full max-w-md flex-col items-center gap-4">
-              <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Two integrations, one inbox</p>
+              <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Three integrations, one inbox</p>
               <ul className="flex flex-wrap items-center justify-center gap-2" aria-label="Integrations">
                 {LIVE_CHANNELS.map((channel) => (
                   <li key={channel.platform}>

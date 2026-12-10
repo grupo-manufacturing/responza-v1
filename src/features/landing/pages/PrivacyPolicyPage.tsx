@@ -24,7 +24,7 @@ export function PrivacyPolicyPage() {
   usePageMeta(SEO_PAGES.privacy)
 
   return (
-    <LegalPageLayout title="Privacy Policy" lastUpdated="December 7, 2026">
+    <LegalPageLayout title="Privacy Policy" lastUpdated="December 10, 2026">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           This Privacy Policy describes how Grupo Technologies Private Limited (&quot;Company&quot;,
@@ -93,6 +93,7 @@ export function PrivacyPolicyPage() {
             items={[
               'WhatsApp Business phone number / phone number ID, WhatsApp Business Account IDs, display name, and access tokens issued through Meta',
               'Instagram Business account ID, username, profile picture URL, and access tokens issued through Meta',
+              'Gmail address, profile picture URL, and access tokens issued through Google (see Section 10 for Gmail-specific details)',
             ]}
           />
         </LegalSubsection>
@@ -137,7 +138,7 @@ export function PrivacyPolicyPage() {
             Contact and confirm. We never read your full contact list, never write to your contacts,
             and never track your location in the background. The shared location (coordinates and
             address) or contact (name and phone numbers) is sent to the messaging channel you are
-            using, such as WhatsApp, and is stored in your conversation history under Section 10.
+            using, such as WhatsApp, and is stored in your conversation history under Section 11.
           </p>
         </LegalSubsection>
 
@@ -166,7 +167,7 @@ export function PrivacyPolicyPage() {
           items={[
             'We do not sell Personal Data.',
             'We do not use End Customer conversation data to train general-purpose AI models for unrelated products.',
-            'Channels shown as “Coming soon” in the app (for example IndiaMART or Gmail) are not active data sources until you connect them after we enable them.',
+            'Channels shown as “Coming soon” in the app (for example IndiaMART) are not active data sources until you connect them after we enable them.',
           ]}
         />
       </LegalSectionBlock>
@@ -193,9 +194,12 @@ export function PrivacyPolicyPage() {
       <LegalSectionBlock title="7. AI processing (important)">
         <p>
           When you use AI features, relevant conversation text and related context may be sent to
-          our AI service provider (currently OpenAI) to generate outputs such as drafts, summaries,
+          our AI service provider (currently Anthropic) to generate outputs such as drafts, summaries,
           translations, or assistant replies. This includes any shared locations and contacts in a
           conversation when you use AI features on it.
+        </p>
+        <p>
+          AI features are not available for Gmail, and Gmail data is not sent to any AI provider.
         </p>
         <p>
           That content is processed to provide the feature you requested. Do not use Responza AI
@@ -209,7 +213,7 @@ export function PrivacyPolicyPage() {
           items={[
             'Infrastructure and platform providers that host or operate the Service (for example cloud database/auth hosting, media storage, and our API host)',
             'Meta Platforms, to the extent needed to connect WhatsApp / Instagram and send or receive messages through Meta’s official APIs',
-            'OpenAI, for AI features described above',
+            'Anthropic, for AI features described above',
             'RevenueCat and Google, for subscription validation and Play Billing',
             'Professional advisers or authorities when required by law',
             'A buyer or successor if we undergo a merger, acquisition, or asset sale (with notice where required)',
@@ -233,34 +237,131 @@ export function PrivacyPolicyPage() {
         />
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="10. Retention">
+      <LegalSectionBlock title="10. Gmail (Google user data)">
+        <p>
+          This section applies when you connect a Gmail account to Responza. Where it differs from
+          the rest of this Privacy Policy, this section applies to your Gmail data.
+        </p>
+
+        <LegalSubsection title="What we access">
+          <p>With your permission, Responza requests these Google permissions:</p>
+          <LegalList
+            items={[
+              'Read your email (gmail.readonly): to receive new emails, show them in your Responza inbox and open their attachments.',
+              'Send email (gmail.send): to send the replies and new emails you write.',
+              'Basic profile (userinfo.profile): to show your profile picture on emails you send.',
+            ]}
+          />
+          <p>Responza cannot delete or change emails in your Gmail account.</p>
+        </LegalSubsection>
+
+        <LegalSubsection title="What we store">
+          <p>
+            For emails that arrive after you connect, and for emails you send from Responza, we
+            store:
+          </p>
+          <LegalList
+            items={[
+              'your Gmail address, your profile picture link and the access credentials Google issues to us;',
+              'sender and recipient names and email addresses;',
+              'the subject, date and plain text of the message;',
+              'the names of attachments.',
+            ]}
+          />
+          <p>
+            We store a copy of a received or sent attachment only when you open it in Responza.
+            Files you attach to an email are passed to Gmail to be sent.
+          </p>
+          <p>
+            We check each new inbox email to decide whether a person needs your reply. Emails we
+            filter out, such as spam, promotions, social updates and automated messages, are not
+            stored. We do not import your older mail.
+          </p>
+        </LegalSubsection>
+
+        <LegalSubsection title="How we use it">
+          <p>
+            We use Gmail data only to provide the email features you see in Responza: showing your
+            emails, and sending the ones you write.
+          </p>
+          <LegalList
+            items={[
+              'We do not send Gmail data to any artificial intelligence provider. Responza’s AI features are not available for email.',
+              'We do not use Gmail data to train AI or machine learning models.',
+              'We do not use Gmail data for advertising.',
+              'We do not sell Gmail data.',
+            ]}
+          />
+        </LegalSubsection>
+
+        <LegalSubsection title="Who can see it">
+          <p>
+            We share Gmail data only with the infrastructure providers that host Responza (database,
+            file storage and servers), to run the service, or where the law requires it.
+          </p>
+          <p>
+            Our staff do not read your emails unless you ask us to and agree, it is needed for
+            security purposes such as investigating abuse, or the law requires it.
+          </p>
+        </LegalSubsection>
+
+        <LegalSubsection title="Deleting your data">
+          <LegalList
+            items={[
+              'Disconnect Gmail in Integrations: we delete your stored emails, attachment copies and Google credentials from Responza, and withdraw our access to your Google account.',
+              'Delete your Responza account: your Gmail data is deleted with it.',
+              'You can also remove Responza’s access at any time at https://myaccount.google.com/permissions.',
+            ]}
+          />
+          <p>Deleting data from Responza does not delete any email in your Gmail account.</p>
+        </LegalSubsection>
+
+        <LegalSubsection title="Limited Use">
+          <p>
+            Responza&apos;s use and transfer to any other app of information received from Google APIs
+            will adhere to the{' '}
+            <a
+              href="https://developers.google.com/terms/api-services-user-data-policy"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-ink underline underline-offset-2 hover:text-accent"
+            >
+              Google API Services User Data Policy
+            </a>
+            , including the Limited Use requirements.
+          </p>
+        </LegalSubsection>
+      </LegalSectionBlock>
+
+      <LegalSectionBlock title="11. Retention">
         <LegalList
           items={[
             'We retain Account and conversation data while your Account is active and as needed to provide the Service',
-            'Conversation data is retained for up to 12 months by default unless deleted earlier or required longer by law',
+            'Conversation data is kept while your account is active, until you delete it or disconnect the channel, unless we are required by law to keep it longer',
             'After account deletion is completed, we delete or anonymise identifiable Account data within 60 days, except where we must retain records for legal, tax, security, or dispute purposes',
           ]}
         />
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="11. Your choices and deletion">
+      <LegalSectionBlock title="12. Your choices and deletion">
         <p>You may:</p>
         <LegalList
           items={[
             'Update business profile details in the app',
-            'Connect or disconnect WhatsApp / Instagram in Integrations',
+            'Connect or disconnect WhatsApp / Instagram / Gmail in Integrations',
             'Cancel a paid subscription in Google Play (Play → Payments & subscriptions, or the Manage link in the Responza Profile screen)',
             'Request deletion of your Responza Account by using Delete account in the app (Profile) or by visiting https://responza.in/delete-account and emailing us from your Account email',
           ]}
         />
         <p>
           Account deletion removes your Account and associated Service data as described above. It
-          does not automatically delete copies of messages that remain on WhatsApp, Instagram, or End
-          Customer devices. Cancelling Play Billing is separate from deleting your Responza Account.
+          does not automatically delete copies of messages that remain on WhatsApp, Instagram, Gmail,
+          or End Customer devices. Cancelling Play Billing is separate from deleting your Responza
+          Account.
         </p>
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="12. International transfers">
+      <LegalSectionBlock title="13. International transfers">
         <p>
           We may process data on servers outside your state or country (including outside India)
           where our providers operate. We take reasonable steps to protect Personal Data in line with
@@ -268,14 +369,14 @@ export function PrivacyPolicyPage() {
         </p>
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="13. Security">
+      <LegalSectionBlock title="14. Security">
         <p>
           We use commercially reasonable safeguards, including encryption in transit (HTTPS) and
           access controls. No method of transmission or storage is 100% secure.
         </p>
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="14. Children’s privacy">
+      <LegalSectionBlock title="15. Children’s privacy">
         <p>
           Responza is for businesses and adults. The Service is not directed to anyone under 18, and
           we do not knowingly collect Personal Data from children under 18. If you believe a minor
@@ -283,7 +384,7 @@ export function PrivacyPolicyPage() {
         </p>
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="15. Changes">
+      <LegalSectionBlock title="16. Changes">
         <p>
           We may update this Privacy Policy by posting a new version on this page and updating the
           &quot;Last updated&quot; date. Material changes may also be communicated in the app or by
@@ -291,7 +392,7 @@ export function PrivacyPolicyPage() {
         </p>
       </LegalSectionBlock>
 
-      <LegalSectionBlock title="16. Contact">
+      <LegalSectionBlock title="17. Contact">
         <p>Grupo Technologies Private Limited (Responza)</p>
         <p>
           Email: <MailLink />

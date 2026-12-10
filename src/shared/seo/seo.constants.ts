@@ -25,14 +25,14 @@ export const SEO_PAGES = {
     title: 'Privacy Policy | Responza AI',
     description:
       'How Grupo Technologies Private Limited collects, uses and protects Responza account, conversation and subscription data for the Android app and website.',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-10',
   },
   terms: {
     path: '/terms-conditions',
     title: 'Terms & Conditions | Responza AI',
     description:
       'Terms for using the Responza Android app and website, including accounts, WhatsApp and Instagram channels, AI features and Google Play billing.',
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-10',
   },
   deleteAccount: {
     path: '/delete-account',
