@@ -38,18 +38,29 @@ export const LANDING_FEATURES = [
     eyebrow: 'One inbox',
     title: 'All your customer chats, finally in one place.',
     description:
-      'WhatsApp Business and Instagram DMs sit side by side. Filter by channel, see unread counts and delivery status in real time, and send text, photos, videos and documents without switching apps.',
+      'WhatsApp Business, Instagram DMs and Gmail sit side by side. Filter by channel, see unread counts and delivery status in real time, and send text, photos, videos and documents without switching apps.',
     points: ['Filter by channel', 'Live unread & delivery status', 'Photos, videos & documents'],
     screen: '/mockups/app-inbox.webp',
-    alt: 'Responza inbox showing WhatsApp and Instagram conversations together',
+    alt: 'Responza inbox showing WhatsApp, Instagram and Gmail conversations together',
     tone: 'mint' as ShowcaseTone,
+  },
+  {
+    id: 'gmail',
+    eyebrow: 'Gmail',
+    title: 'Business email, in the same inbox.',
+    description:
+      'Connect Gmail to read your business emails, reply, send new emails and share attachments from the same inbox. AI features don’t apply to email.',
+    points: ['Read and reply to email', 'Send new emails', 'Share attachments', 'No AI on email'],
+    screen: '/mockups/app-integrations.webp',
+    alt: 'Responza integrations screen with Gmail ready to connect alongside WhatsApp and Instagram',
+    tone: 'sky' as ShowcaseTone,
   },
   {
     id: 'replies',
     eyebrow: 'AI draft replies',
     title: 'Reply in seconds, in your own voice.',
     description:
-      'Responza reads the conversation and your business details, then drafts the reply right in the composer. Edit it or send it as it is. Nothing goes out until you tap send.',
+      'On WhatsApp and Instagram, Responza reads the conversation and your business details, then drafts the reply right in the composer. Edit it or send it as it is. Nothing goes out until you tap send. AI drafts are not available for Gmail.',
     points: ['Drafts from the live conversation', 'Sounds like your brand', 'You approve every message'],
     screen: '/mockups/app-draft.webp',
     alt: 'An AI drafted reply waiting in the Responza chat composer',
@@ -60,7 +71,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'Translation',
     title: 'Understand every customer, whatever they write in.',
     description:
-      'Translate any incoming message with one tap and reply with confidence. No copy-pasting into other apps, no guessing what a message means.',
+      'On WhatsApp and Instagram chats, translate any incoming message with one tap and reply with confidence. No copy-pasting into other apps, no guessing what a message means. Translation is not available for Gmail.',
     points: ['One-tap message translation', 'Works inside the chat', 'Reply in the same thread'],
     screen: '/mockups/app-translate.webp',
     alt: 'A customer message translated into Hindi inside a Responza chat',
@@ -71,7 +82,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'Summaries',
     title: 'Catch up on a long chat in a glance.',
     description:
-      'Get an instant summary of any conversation: what the customer wants, what you quoted and what is still open. Perfect before a reply, or between meetings.',
+      'On WhatsApp and Instagram, get an instant summary of any conversation: what the customer wants, what you quoted and what is still open. Perfect before a reply, or between meetings. Summaries are not available for Gmail.',
     points: ['What the customer wants', 'What you already said', 'What is still open'],
     screen: '/mockups/app-summary.webp',
     alt: 'A Responza conversation summary sheet over a customer chat',
@@ -82,7 +93,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'AI assistant',
     title: 'Ask your inbox anything.',
     description:
-      'Find out which chats need a reply and who to follow up with, or get help with captions, follow-ups and quick business answers.',
+      'For WhatsApp and Instagram, find out which chats need a reply and who to follow up with, or get help with captions, follow-ups and quick business answers. The assistant does not use Gmail data.',
     points: ['Which chats need a reply?', 'Who should I follow up with?', 'Captions & follow-ups'],
     screen: '/mockups/app-ai.webp',
     alt: 'The Responza AI assistant home screen with suggested questions',
@@ -99,12 +110,14 @@ export const HOW_IT_WORKS = [
   {
     step: '02',
     title: 'Connect your channels',
-    description: 'Link your WhatsApp Business number and Instagram account. No developer setup needed.',
+    description:
+      'Link your WhatsApp Business number, Instagram account and Gmail. No developer setup needed.',
   },
   {
     step: '03',
     title: 'Reply with AI',
-    description: 'Add your business details once. Responza drafts, translates and summarises, and you stay in control.',
+    description:
+      'Add your business details once. On WhatsApp and Instagram, Responza drafts, translates and summarises, and you stay in control. AI features don’t apply to email.',
   },
 ] as const
 
@@ -172,17 +185,17 @@ export const PRICING_PLANS = [
 ] as const
 
 export const PLAN_FEATURES = [
-  'WhatsApp Business & Instagram in one inbox',
-  'AI draft replies you approve',
-  'Translation & conversation summaries',
-  'AI business assistant',
+  'WhatsApp, Instagram & Gmail in one inbox',
+  'AI draft replies you approve (WhatsApp & Instagram)',
+  'Translation & conversation summaries (chats)',
+  'AI business assistant (chats)',
   'Instant push notifications',
 ] as const
 
 export const LANDING_FAQS = [
   {
     q: 'What is Responza AI?',
-    a: 'Responza is a mobile app that brings your WhatsApp Business and Instagram conversations into one inbox, with AI draft replies, instant translation and conversation summaries.',
+    a: 'Responza is a mobile app that brings WhatsApp Business, Instagram and Gmail into one inbox. On WhatsApp and Instagram you get AI draft replies, instant translation and conversation summaries. AI features are not available for Gmail.',
   },
   {
     q: 'Is the app available yet?',

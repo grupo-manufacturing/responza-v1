@@ -1,7 +1,7 @@
 export const SITE_URL = 'https://responza.in'
 
 const SITE_DESCRIPTION =
-  'Responza puts WhatsApp Business and Instagram DMs in one AI inbox. Draft replies, translate and summarise chats in seconds. Download on Google Play.'
+  'Responza puts WhatsApp Business, Instagram and Gmail in one inbox. Draft replies, translate and summarise WhatsApp and Instagram chats in seconds. AI features don’t apply to email. Download on Google Play.'
 
 export type SeoPage = {
   readonly path: string

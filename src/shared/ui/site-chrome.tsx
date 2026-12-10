@@ -181,7 +181,7 @@ export function SiteFooter() {
           <div>
             <Wordmark className="h-[17px]" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-on-dark-muted">
-              One AI inbox for WhatsApp Business and Instagram. Reply faster, never miss a customer.
+              One inbox for WhatsApp Business, Instagram and Gmail. Reply faster, never miss a customer.
             </p>
             <a
               href={PLAY_STORE_URL}
