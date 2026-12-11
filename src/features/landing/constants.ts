@@ -49,8 +49,8 @@ export const LANDING_FEATURES = [
     eyebrow: 'Gmail',
     title: 'Business email, in the same inbox.',
     description:
-      'Connect Gmail to read your business emails, reply, send new emails and share attachments from the same inbox. AI features don’t apply to email.',
-    points: ['Read and reply to email', 'Send new emails', 'Share attachments', 'No AI on email'],
+      'Connect Gmail to read your business emails, reply, send new emails and share attachments from the same inbox. AI can draft your reply, summarise a thread and translate an email.',
+    points: ['Read and reply to email', 'Send new emails', 'Share attachments', 'AI drafts, summaries & translation'],
     screen: '/mockups/app-integrations.webp',
     alt: 'Responza integrations screen with Gmail ready to connect alongside WhatsApp and Instagram',
     tone: 'sky' as ShowcaseTone,
@@ -60,7 +60,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'AI draft replies',
     title: 'Reply in seconds, in your own voice.',
     description:
-      'On WhatsApp and Instagram, Responza reads the conversation and your business details, then drafts the reply right in the composer. Edit it or send it as it is. Nothing goes out until you tap send. AI drafts are not available for Gmail.',
+      'On WhatsApp, Instagram and Gmail, Responza reads the conversation and your business details, then drafts the reply right in the composer. Edit it or send it as it is. Nothing goes out until you tap send.',
     points: ['Drafts from the live conversation', 'Sounds like your brand', 'You approve every message'],
     screen: '/mockups/app-draft.webp',
     alt: 'An AI drafted reply waiting in the Responza chat composer',
@@ -71,8 +71,8 @@ export const LANDING_FEATURES = [
     eyebrow: 'Translation',
     title: 'Understand every customer, whatever they write in.',
     description:
-      'On WhatsApp and Instagram chats, translate any incoming message with one tap and reply with confidence. No copy-pasting into other apps, no guessing what a message means. Translation is not available for Gmail.',
-    points: ['One-tap message translation', 'Works inside the chat', 'Reply in the same thread'],
+      'In WhatsApp and Instagram chats and in Gmail, translate any incoming message with one tap and reply with confidence. No copy-pasting into other apps, no guessing what a message means.',
+    points: ['One-tap message translation', 'Works inside chats and email', 'Reply in the same thread'],
     screen: '/mockups/app-translate.webp',
     alt: 'A customer message translated into Hindi inside a Responza chat',
     tone: 'amber' as ShowcaseTone,
@@ -82,7 +82,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'Summaries',
     title: 'Catch up on a long chat in a glance.',
     description:
-      'On WhatsApp and Instagram, get an instant summary of any conversation: what the customer wants, what you quoted and what is still open. Perfect before a reply, or between meetings. Summaries are not available for Gmail.',
+      'Get an instant summary of any chat or email thread: what the customer wants, what you quoted and what is still open. Perfect before a reply, or between meetings.',
     points: ['What the customer wants', 'What you already said', 'What is still open'],
     screen: '/mockups/app-summary.webp',
     alt: 'A Responza conversation summary sheet over a customer chat',
@@ -93,7 +93,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'AI assistant',
     title: 'Ask your inbox anything.',
     description:
-      'For WhatsApp and Instagram, find out which chats need a reply and who to follow up with, or get help with captions, follow-ups and quick business answers. The assistant does not use Gmail data.',
+      'Find out which chats and emails need a reply and who to follow up with, or get help with captions, follow-ups and quick business answers.',
     points: ['Which chats need a reply?', 'Who should I follow up with?', 'Captions & follow-ups'],
     screen: '/mockups/app-ai.webp',
     alt: 'The Responza AI assistant home screen with suggested questions',
@@ -117,7 +117,7 @@ export const HOW_IT_WORKS = [
     step: '03',
     title: 'Reply with AI',
     description:
-      'Add your business details once. On WhatsApp and Instagram, Responza drafts, translates and summarises, and you stay in control. AI features don’t apply to email.',
+      'Add your business details once. Responza drafts, translates and summarises your chats and emails, and you stay in control.',
   },
 ] as const
 
@@ -186,16 +186,16 @@ export const PRICING_PLANS = [
 
 export const PLAN_FEATURES = [
   'WhatsApp, Instagram & Gmail in one inbox',
-  'AI draft replies you approve (WhatsApp & Instagram)',
-  'Translation & conversation summaries (chats)',
-  'AI business assistant (chats)',
+  'AI draft replies you approve',
+  'Translation & conversation summaries',
+  'AI business assistant',
   'Instant push notifications',
 ] as const
 
 export const LANDING_FAQS = [
   {
     q: 'What is Responza AI?',
-    a: 'Responza is a mobile app that brings WhatsApp Business, Instagram and Gmail into one inbox. On WhatsApp and Instagram you get AI draft replies, instant translation and conversation summaries. AI features are not available for Gmail.',
+    a: 'Responza is a mobile app that brings WhatsApp Business, Instagram and Gmail into one inbox. You get AI draft replies, instant translation and conversation summaries for your chats and emails.',
   },
   {
     q: 'Is the app available yet?',
@@ -207,7 +207,7 @@ export const LANDING_FAQS = [
   },
   {
     q: 'How do AI draft replies work?',
-    a: 'When a customer messages you on WhatsApp or Instagram, Responza drafts a reply in the composer from the conversation and your business details. You review, edit and send it yourself. Nothing goes out automatically.',
+    a: 'When a customer messages or emails you, tap to draft and Responza writes a reply in the composer from the conversation and your business details. You review, edit and send it yourself. Nothing goes out automatically.',
   },
   {
     q: 'Can I still reply from WhatsApp or Instagram directly?',

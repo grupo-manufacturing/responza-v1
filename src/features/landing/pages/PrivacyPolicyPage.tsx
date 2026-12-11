@@ -24,7 +24,7 @@ export function PrivacyPolicyPage() {
   usePageMeta(SEO_PAGES.privacy)
 
   return (
-    <LegalPageLayout title="Privacy Policy" lastUpdated="December 10, 2026">
+    <LegalPageLayout title="Privacy Policy" lastUpdated="December 11, 2026">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           This Privacy Policy describes how Grupo Technologies Private Limited (&quot;Company&quot;,
@@ -199,7 +199,8 @@ export function PrivacyPolicyPage() {
           conversation when you use AI features on it.
         </p>
         <p>
-          AI features are not available for Gmail, and Gmail data is not sent to any AI provider.
+          This includes email from a connected Gmail account when you use AI features on it. Section
+          10 explains what is sent.
         </p>
         <p>
           That content is processed to provide the feature you requested. Do not use Responza AI
@@ -247,7 +248,7 @@ export function PrivacyPolicyPage() {
           <p>With your permission, Responza requests these Google permissions:</p>
           <LegalList
             items={[
-              'Read your email (gmail.readonly): to receive new emails, show them in your Responza inbox and open their attachments.',
+              'Read your email (gmail.readonly): to receive new emails, show them in your Responza inbox, open their attachments and provide the AI features you use on them.',
               'Send email (gmail.send): to send the replies and new emails you write.',
               'Basic profile (userinfo.profile): to show your profile picture on emails you send.',
             ]}
@@ -282,22 +283,43 @@ export function PrivacyPolicyPage() {
         <LegalSubsection title="How we use it">
           <p>
             We use Gmail data only to provide the email features you see in Responza: showing your
-            emails, and sending the ones you write.
+            emails, sending the ones you write, and the AI features described below when you choose
+            to use them.
           </p>
           <LegalList
             items={[
-              'We do not send Gmail data to any artificial intelligence provider. Responza’s AI features are not available for email.',
-              'We do not use Gmail data to train AI or machine learning models.',
+              'We do not use Gmail data, or allow it to be used, to develop, improve or train generalised AI or machine learning models.',
               'We do not use Gmail data for advertising.',
               'We do not sell Gmail data.',
             ]}
           />
         </LegalSubsection>
 
+        <LegalSubsection title="AI features and your email">
+          <p>
+            AI features process your email only when you ask for them. We then send the following to
+            our AI service provider (currently Anthropic) to produce the result:
+          </p>
+          <LegalList
+            items={[
+              'Draft a reply: the subject, recent emails in the thread, sender names, attachment names, anything you have typed as notes and your business details.',
+              'Summarise a thread: the subject, recent emails in the thread, sender names, attachment names and your business details.',
+              'Translate an email: the text of that email.',
+              'Ask the AI assistant: the contact names, email addresses, subjects and email text it needs to answer your question, including attachment names.',
+            ]}
+          />
+          <p>
+            The contents of attachments are not sent. Anthropic processes this data to provide the
+            feature and may not use it to train its models. AI results can be wrong, and nothing is
+            sent to anyone until you send it yourself.
+          </p>
+        </LegalSubsection>
+
         <LegalSubsection title="Who can see it">
           <p>
             We share Gmail data only with the infrastructure providers that host Responza (database,
-            file storage and servers), to run the service, or where the law requires it.
+            file storage and servers), to run the service, with our AI service provider when you use
+            an AI feature, or where the law requires it.
           </p>
           <p>
             Our staff do not read your emails unless you ask us to and agree, it is needed for

@@ -54,8 +54,8 @@ export function LandingHero() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-xl sm:leading-relaxed">
-              Responza brings WhatsApp Business, Instagram and Gmail into one app. On WhatsApp and Instagram it drafts
-              replies, translates messages and summarises chats. Email stays a normal inbox, with no AI on your mail.
+              Responza brings WhatsApp Business, Instagram and Gmail into one app. It drafts replies, translates
+              messages and summarises conversations, for your chats and your email.
             </p>
 
             <div className="mt-8 flex w-full max-w-md flex-col items-center gap-4">

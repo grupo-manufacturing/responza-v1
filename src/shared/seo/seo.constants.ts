@@ -1,7 +1,7 @@
 export const SITE_URL = 'https://responza.in'
 
 const SITE_DESCRIPTION =
-  'Responza puts WhatsApp Business, Instagram and Gmail in one inbox. Draft replies, translate and summarise WhatsApp and Instagram chats in seconds. AI features don’t apply to email. Download on Google Play.'
+  'Responza puts WhatsApp Business, Instagram and Gmail in one inbox. Draft replies, translate and summarise your chats and emails in seconds with AI. Download on Google Play.'
 
 export type SeoPage = {
   readonly path: string
@@ -18,21 +18,21 @@ export const SEO_PAGES = {
     path: '/',
     title: 'Responza AI: WhatsApp & Instagram Inbox',
     description: SITE_DESCRIPTION,
-    lastModified: '2026-12-07',
+    lastModified: '2026-12-11',
   },
   privacy: {
     path: '/privacy-policy',
     title: 'Privacy Policy | Responza AI',
     description:
       'How Grupo Technologies Private Limited collects, uses and protects Responza account, conversation and subscription data for the Android app and website.',
-    lastModified: '2026-12-10',
+    lastModified: '2026-12-11',
   },
   terms: {
     path: '/terms-conditions',
     title: 'Terms & Conditions | Responza AI',
     description:
       'Terms for using the Responza Android app and website, including accounts, WhatsApp and Instagram channels, AI features and Google Play billing.',
-    lastModified: '2026-12-10',
+    lastModified: '2026-12-11',
   },
   deleteAccount: {
     path: '/delete-account',

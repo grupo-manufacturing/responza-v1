@@ -24,7 +24,7 @@ export function TermsPage() {
   usePageMeta(SEO_PAGES.terms)
 
   return (
-    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 10, 2026" dateLabel="Effective Date">
+    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 11, 2026" dateLabel="Effective Date">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           These Terms &amp; Conditions (&quot;Terms&quot;) are a legal agreement between you
@@ -57,7 +57,7 @@ export function TermsPage() {
             'A unified inbox to read and reply to customer conversations',
             'Sharing locations and contacts in a chat',
             'Quoted replies',
-            'AI-assisted tools such as draft replies, conversation summaries, translation, and an in-app assistant (not available for Gmail)',
+            'AI-assisted tools such as draft replies, conversation summaries, translation, and an in-app assistant',
             'Optional Responza Pro subscription features gated behind a free trial and/or paid plan',
           ]}
         />
@@ -125,6 +125,10 @@ export function TermsPage() {
         <p>
           You remain solely responsible for every message you send to End Customers, including any
           AI-assisted content you choose to send.
+        </p>
+        <p>
+          When you use AI features on a chat or email, its content is processed by our AI service
+          provider as described in the Privacy Policy.
         </p>
         <p>Do not rely on AI features for legal, medical, or other high-risk advice.</p>
       </LegalSectionBlock>
