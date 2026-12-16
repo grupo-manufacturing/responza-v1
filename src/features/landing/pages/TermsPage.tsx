@@ -24,7 +24,7 @@ export function TermsPage() {
   usePageMeta(SEO_PAGES.terms)
 
   return (
-    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 11, 2026" dateLabel="Effective Date">
+    <LegalPageLayout title="Terms & Conditions" lastUpdated="December 16, 2026" dateLabel="Effective Date">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           These Terms &amp; Conditions (&quot;Terms&quot;) are a legal agreement between you
@@ -53,7 +53,7 @@ export function TermsPage() {
         <p>Responza is an AI-powered inbox for businesses. Current core features include:</p>
         <LegalList
           items={[
-            'Connecting WhatsApp Business, Instagram business messaging, and Gmail',
+            'Connecting WhatsApp Business and Instagram business messaging',
             'A unified inbox to read and reply to customer conversations',
             'Sharing locations and contacts in a chat',
             'Quoted replies',

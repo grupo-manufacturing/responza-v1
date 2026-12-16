@@ -9,12 +9,11 @@ export const NAV_LINKS = [
   { href: '/blog', label: 'Blog' },
 ] as const
 
-export type LandingPlatform = 'whatsapp' | 'instagram' | 'indiamart' | 'gmail' | 'tally' | 'shopify' | 'tiktok'
+export type LandingPlatform = 'whatsapp' | 'instagram' | 'indiamart' | 'tally' | 'shopify' | 'tiktok'
 
 export const LIVE_CHANNELS = [
   { platform: 'whatsapp', label: 'WhatsApp Business', logo: '/whatsapp.webp', kind: 'Customer chats' },
   { platform: 'instagram', label: 'Instagram DMs', logo: '/instagram.webp', kind: 'Direct messages' },
-  { platform: 'gmail', label: 'Gmail', logo: '/gmail.webp', kind: 'Email' },
 ] as const
 
 export const ROADMAP_CHANNELS = [
@@ -38,29 +37,18 @@ export const LANDING_FEATURES = [
     eyebrow: 'One inbox',
     title: 'All your customer chats, finally in one place.',
     description:
-      'WhatsApp Business, Instagram DMs and Gmail sit side by side. Filter by channel, see unread counts and delivery status in real time, and send text, photos, videos and documents without switching apps.',
+      'WhatsApp Business and Instagram DMs sit side by side. Filter by channel, see unread counts and delivery status in real time, and send text, photos, videos and documents without switching apps.',
     points: ['Filter by channel', 'Live unread & delivery status', 'Photos, videos & documents'],
     screen: '/mockups/app-inbox.webp',
-    alt: 'Responza inbox showing WhatsApp, Instagram and Gmail conversations together',
+    alt: 'Responza inbox showing WhatsApp and Instagram conversations together',
     tone: 'mint' as ShowcaseTone,
-  },
-  {
-    id: 'gmail',
-    eyebrow: 'Gmail',
-    title: 'Business email, in the same inbox.',
-    description:
-      'Connect Gmail to read your business emails, reply, send new emails and share attachments from the same inbox. AI can draft your reply, summarise a thread and translate an email.',
-    points: ['Read and reply to email', 'Send new emails', 'Share attachments', 'AI drafts, summaries & translation'],
-    screen: '/mockups/app-integrations.webp',
-    alt: 'Responza integrations screen with Gmail ready to connect alongside WhatsApp and Instagram',
-    tone: 'sky' as ShowcaseTone,
   },
   {
     id: 'replies',
     eyebrow: 'AI draft replies',
     title: 'Reply in seconds, in your own voice.',
     description:
-      'On WhatsApp, Instagram and Gmail, Responza reads the conversation and your business details, then drafts the reply right in the composer. Edit it or send it as it is. Nothing goes out until you tap send.',
+      'On WhatsApp and Instagram, Responza reads the conversation and your business details, then drafts the reply right in the composer. Edit it or send it as it is. Nothing goes out until you tap send.',
     points: ['Drafts from the live conversation', 'Sounds like your brand', 'You approve every message'],
     screen: '/mockups/app-draft.webp',
     alt: 'An AI drafted reply waiting in the Responza chat composer',
@@ -71,8 +59,8 @@ export const LANDING_FEATURES = [
     eyebrow: 'Translation',
     title: 'Understand every customer, whatever they write in.',
     description:
-      'In WhatsApp and Instagram chats and in Gmail, translate any incoming message with one tap and reply with confidence. No copy-pasting into other apps, no guessing what a message means.',
-    points: ['One-tap message translation', 'Works inside chats and email', 'Reply in the same thread'],
+      'In WhatsApp and Instagram chats, translate any incoming message with one tap and reply with confidence. No copy-pasting into other apps, no guessing what a message means.',
+    points: ['One-tap message translation', 'Works inside every chat', 'Reply in the same thread'],
     screen: '/mockups/app-translate.webp',
     alt: 'A customer message translated into Hindi inside a Responza chat',
     tone: 'amber' as ShowcaseTone,
@@ -82,7 +70,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'Summaries',
     title: 'Catch up on a long chat in a glance.',
     description:
-      'Get an instant summary of any chat or email thread: what the customer wants, what you quoted and what is still open. Perfect before a reply, or between meetings.',
+      'Get an instant summary of any chat: what the customer wants, what you quoted and what is still open. Perfect before a reply, or between meetings.',
     points: ['What the customer wants', 'What you already said', 'What is still open'],
     screen: '/mockups/app-summary.webp',
     alt: 'A Responza conversation summary sheet over a customer chat',
@@ -93,7 +81,7 @@ export const LANDING_FEATURES = [
     eyebrow: 'AI assistant',
     title: 'Ask your inbox anything.',
     description:
-      'Find out which chats and emails need a reply and who to follow up with, or get help with captions, follow-ups and quick business answers.',
+      'Find out which chats need a reply and who to follow up with, or get help with captions, follow-ups and quick business answers.',
     points: ['Which chats need a reply?', 'Who should I follow up with?', 'Captions & follow-ups'],
     screen: '/mockups/app-ai.webp',
     alt: 'The Responza AI assistant home screen with suggested questions',
@@ -111,13 +99,13 @@ export const HOW_IT_WORKS = [
     step: '02',
     title: 'Connect your channels',
     description:
-      'Link your WhatsApp Business number, Instagram account and Gmail. No developer setup needed.',
+      'Link your WhatsApp Business number and Instagram account. No developer setup needed.',
   },
   {
     step: '03',
     title: 'Reply with AI',
     description:
-      'Add your business details once. Responza drafts, translates and summarises your chats and emails, and you stay in control.',
+      'Add your business details once. Responza drafts, translates and summarises your chats, and you stay in control.',
   },
 ] as const
 
@@ -185,7 +173,7 @@ export const PRICING_PLANS = [
 ] as const
 
 export const PLAN_FEATURES = [
-  'WhatsApp, Instagram & Gmail in one inbox',
+  'WhatsApp & Instagram in one inbox',
   'AI draft replies you approve',
   'Translation & conversation summaries',
   'AI business assistant',
@@ -195,7 +183,7 @@ export const PLAN_FEATURES = [
 export const LANDING_FAQS = [
   {
     q: 'What is Responza AI?',
-    a: 'Responza is a mobile app that brings WhatsApp Business, Instagram and Gmail into one inbox. You get AI draft replies, instant translation and conversation summaries for your chats and emails.',
+    a: 'Responza is a mobile app that brings WhatsApp Business and Instagram into one inbox. You get AI draft replies, instant translation and conversation summaries for your chats.',
   },
   {
     q: 'Is the app available yet?',
@@ -207,7 +195,7 @@ export const LANDING_FAQS = [
   },
   {
     q: 'How do AI draft replies work?',
-    a: 'When a customer messages or emails you, tap to draft and Responza writes a reply in the composer from the conversation and your business details. You review, edit and send it yourself. Nothing goes out automatically.',
+    a: 'When a customer messages you, tap to draft and Responza writes a reply in the composer from the conversation and your business details. You review, edit and send it yourself. Nothing goes out automatically.',
   },
   {
     q: 'Can I still reply from WhatsApp or Instagram directly?',
@@ -223,7 +211,7 @@ export const LANDING_FAQS = [
   },
   {
     q: 'Will Responza work with IndiaMART or Tally?',
-    a: 'WhatsApp Business, Instagram and Gmail are supported today. IndiaMART, Tally and Shopify are on our roadmap.',
+    a: 'WhatsApp Business and Instagram are supported today. IndiaMART, Tally and Shopify are on our roadmap.',
   },
   {
     q: 'Is Responza connected to Meta?',

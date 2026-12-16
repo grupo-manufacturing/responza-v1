@@ -54,12 +54,12 @@ export function LandingHero() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-xl sm:leading-relaxed">
-              Responza brings WhatsApp Business, Instagram and Gmail into one app. It drafts replies, translates
-              messages and summarises conversations, for your chats and your email.
+              Responza brings WhatsApp Business and Instagram into one app. It drafts replies, translates
+              messages and summarises conversations for your customer chats.
             </p>
 
             <div className="mt-8 flex w-full max-w-md flex-col items-center gap-4">
-              <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Three integrations, one inbox</p>
+              <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Two integrations, one inbox</p>
               <ul className="flex flex-wrap items-center justify-center gap-2" aria-label="Integrations">
                 {LIVE_CHANNELS.map((channel) => (
                   <li key={channel.platform}>
