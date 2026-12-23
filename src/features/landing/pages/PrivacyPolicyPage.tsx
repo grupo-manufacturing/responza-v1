@@ -24,7 +24,7 @@ export function PrivacyPolicyPage() {
   usePageMeta(SEO_PAGES.privacy)
 
   return (
-    <LegalPageLayout title="Privacy Policy" lastUpdated="December 16, 2026">
+    <LegalPageLayout title="Privacy Policy" lastUpdated="December 23, 2026">
       <div className="space-y-3 text-sm leading-relaxed text-ink-muted">
         <p>
           This Privacy Policy describes how Grupo Technologies Private Limited (&quot;Company&quot;,
@@ -231,6 +231,14 @@ export function PrivacyPolicyPage() {
             'You can disconnect a channel in the app. You may also revoke Responza’s access in your Meta account settings where Meta provides that control',
           ]}
         />
+        <p>
+          <strong>Importing past chats.</strong> If you connect a number you already use in the
+          WhatsApp Business app, and you agree in WhatsApp to share your chat history, we import
+          your one-to-one chats from the 14 days before you connect, including photos and files.
+          Meta may send us up to six months of history. We discard anything older than 14 days
+          without saving it. We also receive your WhatsApp contacts and keep only the names of
+          people in the imported chats.
+        </p>
       </LegalSectionBlock>
 
       <LegalSectionBlock title="10. Retention">
