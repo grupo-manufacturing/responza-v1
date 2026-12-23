@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import '@fontsource-variable/inter/opsz.css';
+@import '@fontsource-variable/inter/opsz-italic.css';
 
 @import 'tailwindcss';
 
@@ -80,7 +81,7 @@
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
 @theme {
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
 
   --radius-pill: 9999px;
   --radius-card: 1.25rem;
@@ -429,4 +430,25 @@
 .mask-fade-grid {
   -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
   mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+}
+
+@media (max-width: 767px) {
+  .animate-aurora,
+  .animate-float-gentle,
+  .animate-float-slow {
+    animation: none;
+  }
+
+  .glass-dark,
+  .glass-strong {
+    backdrop-filter: none;
+  }
+
+  .glass-strong {
+    background: var(--c-surface-card);
+  }
+
+  [class*='blur-['] {
+    filter: blur(60px);
+  }
 }

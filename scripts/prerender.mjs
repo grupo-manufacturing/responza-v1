@@ -1,6 +1,6 @@
 // Runs after `vite build` + `vite build --ssr`. Writes static HTML for the public pages into dist/
 // so crawlers get real content, plus sitemap.xml for the indexable ones. Any other URL gets 404.html.
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -46,6 +46,20 @@ function splitLeadingResourceHints(appHtml) {
 
 const NOINDEX_TAG = '<meta name="robots" content="noindex" />'
 
+const assetNames = await readdir(path.join(distDir, 'assets'))
+
+function assetPath(pattern) {
+  const name = assetNames.find((candidate) => pattern.test(candidate))
+  if (name === undefined) throw new Error(`Prerender: no built asset matches ${pattern}`)
+  return `/assets/${name}`
+}
+
+const fontPreloadTag = `<link rel="preload" as="font" type="font/woff2" href="${assetPath(/^inter-latin-opsz-normal-.*\.woff2$/)}" crossorigin />`
+
+const pageScriptTags = {
+  '/': [`<link rel="modulepreload" crossorigin href="${assetPath(/^LandingPage-.*\.js$/)}" />`],
+}
+
 function appendToHead(html, tags) {
   return replaceOrThrow(html, /\n(\s*)<\/head>/, (_, indent) => {
     return `\n${tags.map((tag) => `${indent}  ${tag}\n`).join('')}${indent}</head>`
@@ -82,7 +96,7 @@ function jsonLdTag(data) {
 for (const page of PRERENDER_PAGES) {
   const appHtml = await render(page.path)
   const { hints, body } = splitLeadingResourceHints(appHtml)
-  const html = applyHead(template, page, hints).replace(
+  const html = applyHead(template, page, [fontPreloadTag, ...(pageScriptTags[page.path] ?? []), ...hints]).replace(
     ROOT_PLACEHOLDER,
     () => `<div id="root" data-prerendered="${escapeHtml(page.path)}">${body}</div>`,
   )
