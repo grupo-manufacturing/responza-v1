@@ -4,7 +4,6 @@ import {
   PhoneMockup,
   PhoneScreenImage,
   PlayStoreButton,
-  Reveal,
   SparkleIcon,
 } from '@/shared/ui/brand-ui'
 
@@ -44,7 +43,7 @@ export function LandingHero() {
         />
 
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
-          <Reveal className="flex flex-col items-center">
+          <div className="flex flex-col items-center">
             <MetaTechProviderBadge />
 
             <h1 className="mt-6 text-[2.2rem] leading-[1.04] min-[400px]:text-[2.5rem] font-semibold tracking-[-0.045em] text-ink sm:text-7xl lg:text-[5rem]">
@@ -79,11 +78,11 @@ export function LandingHero() {
               </ul>
               <PlayStoreButton href={PLAY_STORE_URL} />
             </div>
-          </Reveal>
+          </div>
         </div>
 
         {/* phone fan */}
-        <Reveal delay={150} className="relative mx-auto mt-12 max-w-6xl sm:mt-14">
+        <div className="relative mx-auto mt-12 max-w-6xl sm:mt-14">
           <div
             className="pointer-events-none absolute top-[6%] left-1/2 h-[26rem] w-[26rem] -translate-x-1/2 rounded-full bg-glow-mint/15 blur-[110px] sm:h-[40rem] sm:w-[40rem]"
             aria-hidden
@@ -148,7 +147,7 @@ export function LandingHero() {
               </span>
             </FloatingChip>
           </div>
-        </Reveal>
+        </div>
       </section>
     </>
   )
