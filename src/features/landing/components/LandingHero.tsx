@@ -1,3 +1,4 @@
+import { Fireworks } from '@/features/landing/components/NewYearOffer'
 import { LIVE_CHANNELS, PLAY_STORE_URL } from '@/features/landing/constants'
 import {
   MetaTechProviderBadge,
@@ -42,6 +43,8 @@ export function LandingHero() {
           aria-hidden
         />
 
+        <Fireworks />
+
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
           <div className="flex flex-col items-center">
             <MetaTechProviderBadge />
@@ -56,6 +59,10 @@ export function LandingHero() {
               Responza brings WhatsApp Business and Instagram into one app. It drafts replies, translates
               messages and summarises conversations for your customer chats.
             </p>
+
+            <div className="mt-5">
+              <PlayStoreButton href={PLAY_STORE_URL} />
+            </div>
 
             <div className="mt-8 flex w-full max-w-md flex-col items-center gap-4">
               <p className="text-[11px] font-medium tracking-[0.16em] text-ink-faint uppercase">Two integrations, one inbox</p>
@@ -76,7 +83,6 @@ export function LandingHero() {
                   </li>
                 ))}
               </ul>
-              <PlayStoreButton href={PLAY_STORE_URL} />
             </div>
           </div>
         </div>

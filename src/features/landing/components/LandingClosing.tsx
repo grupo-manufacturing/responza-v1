@@ -83,11 +83,11 @@ export function LandingClosing() {
           <div className="relative grid items-center gap-12 px-6 py-14 sm:px-12 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-6">
             <Reveal className="text-center lg:text-left">
               <h2 className="text-4xl leading-[1.04] font-semibold tracking-[-0.04em] text-ink sm:text-6xl">
-                Your customers are already messaging.{' '}
-                <span className="text-accent-gradient">Reply like a pro.</span>
+                New year, faster replies.{' '}
+                <span className="text-accent-gradient">Start 2027 at 50% off.</span>
               </h2>
               <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg lg:mx-0">
-                Get Responza on Google Play and give every chat a fast, thoughtful answer, from one inbox.
+                Your customers are already messaging. Get Responza on Google Play and answer every chat from one inbox.
               </p>
               <div className="mt-9 flex flex-col items-center gap-3 lg:items-start">
                 <PlayStoreButton href={PLAY_STORE_URL} />

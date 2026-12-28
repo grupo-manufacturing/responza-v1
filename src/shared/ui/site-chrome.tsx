@@ -6,31 +6,31 @@ import { LEGAL_FOOTER_LINKS } from '@/features/landing/legal.constants'
 import { useOfferCountdown } from '@/features/landing/useOfferCountdown'
 import { LandingButton, LandingLogo, PlayIcon, ThemeToggle, Wordmark } from '@/shared/ui/brand-ui'
 
-function pad2(value: number | undefined): string {
-  return value === undefined ? '--' : value.toString().padStart(2, '0')
+function pad2(value: number): string {
+  return value.toString().padStart(2, '0')
 }
 
 function CountdownUnit({ value, unit }: { readonly value: string; readonly unit: string }) {
   return (
-    <span className="rounded-md bg-black/10 px-1.5 py-0.5">
+    <span className="rounded-md bg-white/10 px-1.5 py-0.5">
       {value}
-      <span className="ml-px font-medium text-black/60">{unit}</span>
+      <span className="ml-px font-medium text-white/60">{unit}</span>
     </span>
   )
 }
 
 function OfferCountdown() {
   const countdown = useOfferCountdown(PRICING_OFFER_ENDS_AT)
-  if (countdown?.expired === true) return null
+  if (countdown === null || countdown.expired) return null
 
   return (
     <span className="flex items-center gap-2">
-      <span className="hidden font-medium text-black/70 sm:inline">Ends in</span>
+      <span className="hidden font-medium text-white/70 sm:inline">Ends in</span>
       <span className="flex items-center gap-1 tabular-nums" role="timer" aria-label="Time left on the offer">
-        <CountdownUnit value={pad2(countdown?.days)} unit="d" />
-        <CountdownUnit value={pad2(countdown?.hours)} unit="h" />
-        <CountdownUnit value={pad2(countdown?.minutes)} unit="m" />
-        <CountdownUnit value={pad2(countdown?.seconds)} unit="s" />
+        <CountdownUnit value={pad2(countdown.days)} unit="d" />
+        <CountdownUnit value={pad2(countdown.hours)} unit="h" />
+        <CountdownUnit value={pad2(countdown.minutes)} unit="m" />
+        <CountdownUnit value={pad2(countdown.seconds)} unit="s" />
       </span>
     </span>
   )
@@ -79,16 +79,17 @@ export function SiteHeader() {
         href="/#pricing"
         onClick={closeMenu}
         className={[
-          'flex items-center justify-center gap-3 overflow-hidden bg-brand px-3 text-xs font-semibold whitespace-nowrap text-black transition-all duration-300 sm:gap-4 sm:text-sm',
+          'flex items-center justify-center gap-3 overflow-hidden bg-[#14112e] px-3 text-xs font-semibold whitespace-nowrap text-white transition-all duration-300 sm:gap-4 sm:text-sm',
           scrolled ? 'invisible h-0' : 'h-10',
         ].join(' ')}
       >
         <span>
-          <span className="sm:hidden">50% off all plans</span>
-          <span className="hidden sm:inline">Get 50% off on all plans</span>
+          <span className="sm:hidden">New Year 2027: </span>
+          <span className="hidden sm:inline">🎉 New Year 2027 offer: </span>
+          <span className="text-[#ffd57a]">50% off all plans</span>
         </span>
         <OfferCountdown />
-        <span className="hidden underline underline-offset-2 sm:inline">See pricing</span>
+        <span className="hidden text-[#ffd57a] underline underline-offset-2 sm:inline">See pricing</span>
       </a>
       <div className="px-3 pt-3 sm:px-6 sm:pt-4">
         <div

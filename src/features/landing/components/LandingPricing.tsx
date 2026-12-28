@@ -33,13 +33,13 @@ export function LandingPricing() {
       />
       <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          badge="Pricing"
+          badge="New Year 2027 offer"
           title={
             <>
-              Simple pricing. <span className="text-accent-gradient">Every feature included.</span>
+              Start 2027 at <span className="text-accent-gradient">50% off.</span>
             </>
           }
-          description="Pick monthly or save with annual. Only the conversation quota changes, never the features."
+          description="Both plans are half price and include every feature. Only the conversation quota changes."
         />
 
         <div className="mx-auto mt-14 grid max-w-4xl gap-5 md:grid-cols-2">
@@ -47,7 +47,7 @@ export function LandingPricing() {
             <Reveal key={plan.key} delay={index * 110}>
               <div
                 className={[
-                  'relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card-lg)] p-7 sm:p-8',
+                  'relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card-lg)] p-7 ring-1 ring-festive/40 sm:p-8',
                   plan.highlight
                     ? 'border border-accent/40 bg-[linear-gradient(160deg,rgb(52_224_161/0.14),rgb(164_147_255/0.08)_55%,rgb(255_255_255/0.02))] shadow-[0_30px_90px_-30px_rgb(52_224_161/0.45)]'
                     : 'card-surface',
@@ -75,7 +75,7 @@ export function LandingPricing() {
                     <span className="sr-only">Original price </span>
                     {formatInr(plan.originalAmountInr)}
                   </del>
-                  <span className="rounded-full bg-accent/15 px-2.5 py-1 text-xs font-semibold text-accent">
+                  <span className="rounded-full bg-[#14112e] px-3 py-1 text-xs font-semibold text-[#ffd57a]">
                     {discountPercent(plan.originalAmountInr, plan.amountInr)}% OFF
                   </span>
                 </p>

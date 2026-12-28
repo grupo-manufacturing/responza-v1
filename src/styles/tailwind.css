@@ -122,6 +122,7 @@
   --color-accent-warm: var(--c-warm);
   --color-accent-violet: var(--c-violet);
   --color-accent-sky: var(--c-sky);
+  --color-festive: var(--c-festive);
 
   --color-btn: var(--c-btn);
   --color-btn-fg: var(--c-btn-fg);
@@ -151,6 +152,7 @@
   --c-warm: #b45f06;
   --c-violet: #6a4de0;
   --c-sky: #0a74b0;
+  --c-festive: #c98a06;
 
   --c-btn: #0b0b10;
   --c-btn-fg: #ffffff;
@@ -195,6 +197,7 @@
   --c-warm: #ffb86b;
   --c-violet: #a493ff;
   --c-sky: #62c8ff;
+  --c-festive: #ffd57a;
 
   --c-btn: #fafafa;
   --c-btn-fg: #000000;
@@ -327,6 +330,34 @@
 
   [data-theme='dark'] & {
     display: inline-block;
+  }
+}
+
+/* ---------- New Year 2027 campaign ---------- */
+
+@keyframes firework {
+  0% {
+    transform: scale(0.35);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.75;
+  }
+  70%,
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+.firework {
+  animation: firework 5.5s ease-out infinite both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .firework {
+    animation: none;
+    opacity: 0.35;
   }
 }
 
