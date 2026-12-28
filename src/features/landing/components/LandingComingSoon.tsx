@@ -44,7 +44,7 @@ function GroupLabel({ children }: { readonly children: React.ReactNode }) {
 
 export function LandingComingSoon() {
   return (
-    <section id="coming-soon" className="relative scroll-mt-16 border-y border-border-dark bg-surface-muted py-20 sm:py-28">
+    <section id="coming-soon" className="relative scroll-mt-16 border-y border-border-dark bg-surface-muted py-14 sm:py-28">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-20 lg:px-8">
         <SectionHeading
           align="left"

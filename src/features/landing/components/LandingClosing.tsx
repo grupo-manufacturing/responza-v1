@@ -8,7 +8,7 @@ export function LandingClosing() {
 
   return (
     <>
-      <section id="faqs" className="relative scroll-mt-16 overflow-hidden border-t border-border-dark py-20 sm:py-28">
+      <section id="faqs" className="relative scroll-mt-16 overflow-hidden border-t border-border-dark py-14 sm:py-28">
         <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="FAQs"
@@ -67,7 +67,7 @@ export function LandingClosing() {
         </div>
       </section>
 
-      <section id="get-the-app" className="relative scroll-mt-16 overflow-hidden px-4 pb-20 sm:px-6 sm:pb-28 lg:px-8">
+      <section id="get-the-app" className="relative scroll-mt-16 overflow-hidden px-4 pb-14 sm:px-6 sm:pb-28 lg:px-8">
         <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] border border-border-strong bg-surface-dark sm:rounded-[2.5rem]">
           <div className="bg-grid-dark mask-fade-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden />
           <div
@@ -94,7 +94,7 @@ export function LandingClosing() {
               </div>
             </Reveal>
 
-            <Reveal delay={150} className="mx-auto w-[240px] sm:w-[290px]">
+            <Reveal delay={150} className="mx-auto hidden w-[290px] sm:block">
               <PhoneMockup glow="rgb(52 224 161 / 0.4)">
                 <PhoneScreenImage src="/mockups/app-welcome.webp" alt="Responza welcome screen" />
               </PhoneMockup>

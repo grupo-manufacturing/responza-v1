@@ -58,7 +58,7 @@ export function LandingFeatures() {
   const current = LANDING_FEATURES[active] ?? LANDING_FEATURES[0]
 
   return (
-    <section id="features" className="relative scroll-mt-16 py-20 sm:py-28">
+    <section id="features" className="relative scroll-mt-16 py-14 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-3xl text-center">
           <SectionBadge tone="mint">Features</SectionBadge>
@@ -70,9 +70,11 @@ export function LandingFeatures() {
           </p>
         </Reveal>
 
-        <div className="mt-16 grid gap-x-16 lg:mt-24 lg:grid-cols-2">
-          {/* copy column */}
-          <div>
+        <p className="mt-6 text-center text-xs text-ink-faint lg:hidden">Swipe to see all {LANDING_FEATURES.length} features →</p>
+
+        <div className="mt-8 grid gap-x-16 lg:mt-24 lg:grid-cols-2">
+          {/* copy column: a swipeable row on phones, a tall scrolling column on desktop */}
+          <div className="-mx-4 flex min-w-0 snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 [scrollbar-width:none] sm:-mx-6 sm:px-6 lg:mx-0 lg:block lg:overflow-visible lg:px-0 lg:pb-0">
             {LANDING_FEATURES.map((feature, index) => (
               <div
                 key={feature.id}
@@ -80,7 +82,7 @@ export function LandingFeatures() {
                   stepRefs.current[index] = node
                 }}
                 data-index={index}
-                className="flex flex-col justify-center py-10 lg:min-h-[78vh] lg:py-16"
+                className="flex w-[85%] shrink-0 snap-center flex-col sm:w-[60%] lg:min-h-[78vh] lg:w-auto lg:justify-center lg:py-16"
               >
                 <div
                   className={[
@@ -94,11 +96,11 @@ export function LandingFeatures() {
                     </span>
                     <SectionBadge tone={TONE_TO_BADGE[feature.tone]}>{feature.eyebrow}</SectionBadge>
                   </div>
-                  <h3 className="mt-5 text-3xl leading-[1.1] font-semibold tracking-[-0.03em] text-ink sm:text-4xl">
+                  <h3 className="mt-4 text-2xl leading-[1.15] font-semibold tracking-[-0.03em] text-ink lg:mt-5 lg:text-4xl">
                     {feature.title}
                   </h3>
                   <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">{feature.description}</p>
-                  <ul className="mt-6 space-y-3">
+                  <ul className="mt-6 hidden space-y-3 lg:block">
                     {feature.points.map((point) => (
                       <li key={point} className="flex items-center gap-3 text-sm text-on-dark">
                         <span
@@ -113,7 +115,7 @@ export function LandingFeatures() {
                 </div>
 
                 {/* mobile phone */}
-                <div className="relative mx-auto mt-12 w-[230px] sm:w-[260px] lg:hidden">
+                <div className="relative mx-auto mt-6 w-[200px] sm:w-[240px] lg:hidden">
                   <div
                     className={`pointer-events-none absolute top-1/4 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full blur-[90px] ${TONE_TO_ORB[feature.tone]}`}
                     aria-hidden

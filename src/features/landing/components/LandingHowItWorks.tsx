@@ -3,7 +3,7 @@ import { PhoneMockup, PhoneScreenImage, PlayStoreButton, Reveal, SectionHeading 
 
 export function LandingHowItWorks() {
   return (
-    <section id="how-it-works" className="relative scroll-mt-16 overflow-hidden border-y border-border-dark py-20 sm:py-28">
+    <section id="how-it-works" className="relative scroll-mt-16 overflow-hidden border-y border-border-dark py-14 sm:py-28">
       <div
         className="pointer-events-none absolute top-1/2 right-0 h-[32rem] w-[32rem] -translate-y-1/2 translate-x-1/3 rounded-full bg-glow-mint/15 blur-[130px]"
         aria-hidden
@@ -42,7 +42,7 @@ export function LandingHowItWorks() {
           </Reveal>
         </div>
 
-        <Reveal delay={120} className="mx-auto w-[260px] sm:w-[300px]">
+        <Reveal delay={120} className="mx-auto hidden w-[300px] sm:block">
           <PhoneMockup glow="rgb(52 224 161 / 0.35)" className="animate-float-gentle">
             <PhoneScreenImage
               src="/mockups/app-integrations.webp"

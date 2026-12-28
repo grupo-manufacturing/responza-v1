@@ -26,7 +26,7 @@ function discountPercent(originalAmount: number, amount: number): number {
 
 export function LandingPricing() {
   return (
-    <section id="pricing" className="relative scroll-mt-16 overflow-hidden py-20 sm:py-28">
+    <section id="pricing" className="relative scroll-mt-16 overflow-hidden py-14 sm:py-28">
       <div
         className="pointer-events-none absolute inset-x-0 bottom-0 h-[34rem] bg-[radial-gradient(ellipse_60%_55%_at_50%_100%,rgb(52_224_161/0.16),transparent)]"
         aria-hidden

@@ -178,8 +178,8 @@ export function SiteFooter() {
         aria-hidden
       />
       <div className="relative mx-auto max-w-6xl px-4 pt-16 pb-10 sm:px-6 lg:px-8">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
-          <div>
+        <div className="grid grid-cols-2 gap-8 md:grid-cols-[1.4fr_1fr_1fr_1fr] md:gap-12">
+          <div className="col-span-2 md:col-span-1">
             <Wordmark className="h-[17px]" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-on-dark-muted">
               One inbox for WhatsApp Business and Instagram. Reply faster, never miss a customer.
